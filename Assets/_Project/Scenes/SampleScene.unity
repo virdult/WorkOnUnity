@@ -404,10 +404,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7edf871e8a9d555468d54d44af9f6428, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Core
+  configJson: {fileID: 4900000, guid: a55fd2723ca208f4590933cda3758ade, type: 3}
   playerCollector: {fileID: 1643755484}
+  collectibleSpawner: {fileID: 1437845971}
+  obstacleSpawner: {fileID: 816989756}
   scoreView: {fileID: 895393715}
   healthView: {fileID: 1113768824}
-  startingHealth: 3
 --- !u!1 &816989753
 GameObject:
   m_ObjectHideFlags: 0
@@ -453,8 +455,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Project.Gameplay.ItemSpawner
   itemPrefab: {fileID: 4234763255954963873, guid: 477396389b7a224459addbd1c96abace, type: 3}
-  spawnInterval: 3.5
-  spawnY: 5.5
 --- !u!1 &895393711
 GameObject:
   m_ObjectHideFlags: 0
@@ -838,8 +838,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Project.Gameplay.ItemSpawner
   itemPrefab: {fileID: 7353314272340494923, guid: d20206acdf8025e49baffe5c25c46026, type: 3}
-  spawnInterval: 1.5
-  spawnY: 5.5
 --- !u!1 &1573108611
 GameObject:
   m_ObjectHideFlags: 0
@@ -1131,9 +1129,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981509196ed70cd42975b12788f6e798, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  smoothTime: 0.05
-  maxSpeed: 25
-  tiltFactor: 2
 --- !u!50 &1643755485
 Rigidbody2D:
   serializedVersion: 5

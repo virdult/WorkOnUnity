@@ -1,0 +1,26 @@
+{
+  "startingHealth": 3,
+  "player": {
+    "smoothTime": 0.05,
+    "maxSpeed": 25.0,
+    "tiltFactor": 1.5
+  },
+  "collectibleSpawner": {
+    "spawnInterval": 1.5,
+    "spawnY": 5.5
+  },
+  "obstacleSpawner": {
+    "spawnInterval": 2.1,
+    "spawnY": 5.5
+  },
+  "collectible": {
+    "pointValue": 10,
+    "fallSpeed": 3.0,
+    "despawnY": -6.0
+  },
+  "obstacle": {
+    "damage": 1,
+    "fallSpeed": 3.5,
+    "despawnY": -6.0
+  }
+}

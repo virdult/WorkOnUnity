@@ -6,18 +6,17 @@ namespace Project.Gameplay
 {
     public sealed class PlayerCollector : MonoBehaviour
     {
-        [SerializeField] private float smoothTime = 0.05f;
-        [SerializeField] private float maxSpeed = 25f;
-        [SerializeField] private float tiltFactor = 1.5f;
-
         private Camera _mainCamera;
+        private float _smoothTime;
+        private float _maxSpeed;
+        private float _tiltFactor;
         private float _maxX;
         private float _currentVelocityX;
         private float _dragOffsetX;
         private bool _isDragging;
 
-        public event Action<int> OnItemCollected;
-        public event Action<int> OnObstacleHit;
+        public event Action OnItemCollected;
+        public event Action OnObstacleHit;
 
         private void Awake()
         {
@@ -25,6 +24,13 @@ namespace Project.Gameplay
             float halfScreenWidth = _mainCamera.ViewportToWorldPoint(new Vector3(1f, 0f, 0f)).x;
             float halfPlayerWidth = GetComponent<SpriteRenderer>().bounds.extents.x;
             _maxX = halfScreenWidth - halfPlayerWidth;
+        }
+
+        public void Configure(float smoothTime, float maxSpeed, float tiltFactor)
+        {
+            _smoothTime = smoothTime;
+            _maxSpeed = maxSpeed;
+            _tiltFactor = tiltFactor;
         }
 
         private void Update()
@@ -52,14 +58,14 @@ namespace Project.Gameplay
                 }
             }
 
-            float nextX = Mathf.SmoothDamp(transform.position.x, targetX, ref _currentVelocityX, smoothTime, maxSpeed);
+            float nextX = Mathf.SmoothDamp(transform.position.x, targetX, ref _currentVelocityX, _smoothTime, _maxSpeed);
             nextX = Mathf.Clamp(nextX, -_maxX, _maxX);
 
             Vector3 pos = transform.position;
             pos.x = nextX;
             transform.position = pos;
 
-            transform.rotation = Quaternion.Euler(0f, 0f, -_currentVelocityX * tiltFactor);
+            transform.rotation = Quaternion.Euler(0f, 0f, -_currentVelocityX * _tiltFactor);
         }
 
         private float ScreenToWorldX(Vector2 screenPosition)
@@ -73,17 +79,15 @@ namespace Project.Gameplay
             if (!enabled) return;
             if (!other.TryGetComponent(out FallingItem falling)) return;
 
-            if (other.TryGetComponent(out Collectible collectible))
+            if (other.TryGetComponent(out Collectible _))
             {
-                int value = collectible.PointValue;
                 falling.ReturnToPool();
-                OnItemCollected?.Invoke(value);
+                OnItemCollected?.Invoke();
             }
-            else if (other.TryGetComponent(out Obstacle obstacle))
+            else if (other.TryGetComponent(out Obstacle _))
             {
-                int damage = obstacle.Damage;
                 falling.ReturnToPool();
-                OnObstacleHit?.Invoke(damage);
+                OnObstacleHit?.Invoke();
             }
         }
     }

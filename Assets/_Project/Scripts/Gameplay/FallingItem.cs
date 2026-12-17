@@ -5,23 +5,24 @@ namespace Project.Gameplay
 {
     public sealed class FallingItem : MonoBehaviour
     {
-        [SerializeField] private float fallSpeed = 3f;
-        [SerializeField] private float despawnY = -6f;
-
         private Action<FallingItem> _releaseCallback;
+        private float _fallSpeed;
+        private float _despawnY;
         private bool _isReleased;
 
-        public void Initialize(Action<FallingItem> releaseCallback)
+        public void Initialize(Action<FallingItem> releaseCallback, float fallSpeed, float despawnY)
         {
             _releaseCallback = releaseCallback;
+            _fallSpeed = fallSpeed;
+            _despawnY = despawnY;
             _isReleased = false;
         }
 
         private void Update()
         {
-            transform.Translate(Vector3.down * (fallSpeed * Time.deltaTime));
+            transform.Translate(Vector3.down * (_fallSpeed * Time.deltaTime));
 
-            if (transform.position.y < despawnY)
+            if (transform.position.y < _despawnY)
             {
                 ReturnToPool();
             }
