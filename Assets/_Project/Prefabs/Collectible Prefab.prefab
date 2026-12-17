@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3625319284064916557}
   - component: {fileID: 223411252611237425}
   - component: {fileID: 8210787255822603150}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collectible Prefab
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 0, b: 0.1875372, a: 1}
+  m_Color: {r: 0, g: 1, b: 0.18025136, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -142,3 +142,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80e9bbec1f753934aab48068861efcf2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  pointValue: 10
+  fallSpeed: 3
+  despawnY: -6
