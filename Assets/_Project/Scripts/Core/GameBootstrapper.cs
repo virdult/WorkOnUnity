@@ -7,17 +7,12 @@ namespace Project.Core
     public sealed class GameBootstrapper : MonoBehaviour
     {
         [SerializeField] private PlayerCollector playerCollector;
-        [SerializeField] private ScoreView scoreView;
-        [SerializeField] private HealthView healthView;
+        [SerializeField] private CounterView scoreView;
+        [SerializeField] private CounterView healthView;
         [SerializeField] private int startingHealth = 3;
-
 
         private ScoreModel _scoreModel;
         private HealthModel _healthModel;
-
-        private void HandlePlayerDied(){
-            playerCollector.enabled = false;
-        }
 
         private void Awake()
         {
@@ -29,29 +24,32 @@ namespace Project.Core
         private void OnEnable()
         {
             playerCollector.OnItemCollected += _scoreModel.AddScore;
-            _scoreModel.OnScoreChanged += scoreView.SetScore;
+            _scoreModel.OnScoreChanged += scoreView.SetValue;
 
             playerCollector.OnObstacleHit += _healthModel.TakeDamage;
-            _healthModel.OnHealthChanged += healthView.SetHealth;
+            _healthModel.OnHealthChanged += healthView.SetValue;
             _healthModel.OnDied += HandlePlayerDied;
         }
 
         private void Start()
         {
-            scoreView.SetScore(_scoreModel.CurrentScore);
-
-            healthView.SetHealth(_healthModel.CurrentHealth);
+            scoreView.SetValue(_scoreModel.CurrentScore);
+            healthView.SetValue(_healthModel.CurrentHealth);
         }
 
         private void OnDisable()
         {
             playerCollector.OnItemCollected -= _scoreModel.AddScore;
-            _scoreModel.OnScoreChanged -= scoreView.SetScore;
+            _scoreModel.OnScoreChanged -= scoreView.SetValue;
 
             playerCollector.OnObstacleHit -= _healthModel.TakeDamage;
-            _healthModel.OnHealthChanged -= healthView.SetHealth;
+            _healthModel.OnHealthChanged -= healthView.SetValue;
             _healthModel.OnDied -= HandlePlayerDied;
+        }
 
+        private void HandlePlayerDied()
+        {
+            playerCollector.enabled = false;
         }
     }
 }

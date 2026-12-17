@@ -71,18 +71,19 @@ namespace Project.Gameplay
         private void OnTriggerEnter2D(Collider2D other)
         {
             if (!enabled) return;
-            if (other.TryGetComponent(out Collectible item))
-            {
-                OnItemCollected?.Invoke(item.PointValue);
-                item.ReturnToPool();
-                return;
-            }
+            if (!other.TryGetComponent(out FallingItem falling)) return;
 
-            if (other.TryGetComponent(out Obstacle obstacle))
+            if (other.TryGetComponent(out Collectible collectible))
             {
-                OnObstacleHit?.Invoke(obstacle.Damage);
-                obstacle.ReturnToPool();
-                return;
+                int value = collectible.PointValue;
+                falling.ReturnToPool();
+                OnItemCollected?.Invoke(value);
+            }
+            else if (other.TryGetComponent(out Obstacle obstacle))
+            {
+                int damage = obstacle.Damage;
+                falling.ReturnToPool();
+                OnObstacleHit?.Invoke(damage);
             }
         }
     }

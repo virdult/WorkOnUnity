@@ -5,14 +5,14 @@ using UnityEngine.Pool;
 
 namespace Project.Gameplay
 {
-    public sealed class CollectibleSpawner : MonoBehaviour
+    public sealed class ItemSpawner : MonoBehaviour
     {
-        [SerializeField] private Collectible collectiblePrefab;
+        [SerializeField] private FallingItem itemPrefab;
         [SerializeField] private float spawnInterval = 1.5f;
         [SerializeField] private float spawnY = 5.5f;
 
-        private ObjectPool<Collectible> _pool;
-        private Action<Collectible> _releaseCallback;
+        private ObjectPool<FallingItem> _pool;
+        private Action<FallingItem> _releaseCallback;
         private WaitForSeconds _waitInterval;
         private Coroutine _spawnRoutine;
         private float _spawnMaxX;
@@ -20,12 +20,12 @@ namespace Project.Gameplay
         private void Awake()
         {
             float halfScreenWidth = Camera.main.ViewportToWorldPoint(new Vector3(1f, 0f, 0f)).x;
-            SpriteRenderer prefabRenderer = collectiblePrefab.GetComponent<SpriteRenderer>();
-            float halfItemWidth = prefabRenderer.sprite.bounds.extents.x * Mathf.Abs(collectiblePrefab.transform.localScale.x);
+            SpriteRenderer prefabRenderer = itemPrefab.GetComponent<SpriteRenderer>();
+            float halfItemWidth = prefabRenderer.sprite.bounds.extents.x * Mathf.Abs(itemPrefab.transform.localScale.x);
             _spawnMaxX = halfScreenWidth - halfItemWidth;
 
             _waitInterval = new WaitForSeconds(spawnInterval);
-            _pool = new ObjectPool<Collectible>(CreateCollectible, OnTakeFromPool, OnReturnedToPool);
+            _pool = new ObjectPool<FallingItem>(CreateItem, OnTakeFromPool, OnReturnedToPool);
             _releaseCallback = _pool.Release;
         }
 
@@ -54,14 +54,14 @@ namespace Project.Gameplay
 
         private void SpawnOne()
         {
-            Collectible item = _pool.Get();
+            FallingItem item = _pool.Get();
             float randomX = UnityEngine.Random.Range(-_spawnMaxX, _spawnMaxX);
             item.transform.SetPositionAndRotation(new Vector3(randomX, spawnY, 0f), Quaternion.identity);
             item.Initialize(_releaseCallback);
         }
 
-        private Collectible CreateCollectible() => Instantiate(collectiblePrefab, transform);
-        private void OnTakeFromPool(Collectible item) => item.gameObject.SetActive(true);
-        private void OnReturnedToPool(Collectible item) => item.gameObject.SetActive(false);
+        private FallingItem CreateItem() => Instantiate(itemPrefab, transform);
+        private void OnTakeFromPool(FallingItem item) => item.gameObject.SetActive(true);
+        private void OnReturnedToPool(FallingItem item) => item.gameObject.SetActive(false);
     }
 }

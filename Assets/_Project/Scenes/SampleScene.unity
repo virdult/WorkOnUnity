@@ -417,7 +417,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 816989755}
-  - component: {fileID: 816989754}
+  - component: {fileID: 816989756}
   m_Layer: 0
   m_Name: ObstacleSpawner
   m_TagString: Untagged
@@ -425,21 +425,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &816989754
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 816989753}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 15871591094f43541bcd84f4aa52ba7c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Project.Gameplay.ObstacleSpawner
-  obstaclePrefab: {fileID: -4859329522773703897, guid: 477396389b7a224459addbd1c96abace, type: 3}
-  spawnInterval: 3.5
-  spawnY: 5.5
 --- !u!4 &816989755
 Transform:
   m_ObjectHideFlags: 0
@@ -455,6 +440,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &816989756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 816989753}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b62099e131792498b2f24e93f2bc61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Project.Gameplay.ItemSpawner
+  itemPrefab: {fileID: 4234763255954963873, guid: 477396389b7a224459addbd1c96abace, type: 3}
+  spawnInterval: 3.5
+  spawnY: 5.5
 --- !u!1 &895393711
 GameObject:
   m_ObjectHideFlags: 0
@@ -466,6 +466,7 @@ GameObject:
   - component: {fileID: 895393712}
   - component: {fileID: 895393714}
   - component: {fileID: 895393713}
+  - component: {fileID: 895393716}
   - component: {fileID: 895393715}
   m_Layer: 5
   m_Name: Text (TMP)
@@ -604,10 +605,23 @@ MonoBehaviour:
   m_GameObject: {fileID: 895393711}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f12829cf29336c4693ac989b2535b32, type: 3}
+  m_Script: {fileID: 11500000, guid: 1ebc4ce36e7109041a37521f0c5c5f0a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Project.UI.ScoreView
-  scoreText: {fileID: 895393713}
+  m_EditorClassIdentifier: Assembly-CSharp::Project.UI.CounterView
+  valueText: {fileID: 895393713}
+  format: 'Score: {0}'
+--- !u!114 &895393716
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 895393711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e8bd827a1795dd4cbf2d5fa9bc0d2e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Project.UI.ScalePunch
   punchScale: 1.25
   punchDuration: 0.15
 --- !u!1 &1113768819
@@ -621,6 +635,7 @@ GameObject:
   - component: {fileID: 1113768823}
   - component: {fileID: 1113768822}
   - component: {fileID: 1113768821}
+  - component: {fileID: 1113768825}
   - component: {fileID: 1113768824}
   m_Layer: 5
   m_Name: Text (TMP)
@@ -759,10 +774,23 @@ MonoBehaviour:
   m_GameObject: {fileID: 1113768819}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 38640761144df544da6acfed12810296, type: 3}
+  m_Script: {fileID: 11500000, guid: 1ebc4ce36e7109041a37521f0c5c5f0a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Project.UI.HealthView
-  healthText: {fileID: 1113768821}
+  m_EditorClassIdentifier: Assembly-CSharp::Project.UI.CounterView
+  valueText: {fileID: 1113768821}
+  format: 'Score: {0}'
+--- !u!114 &1113768825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1113768819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e8bd827a1795dd4cbf2d5fa9bc0d2e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Project.UI.ScalePunch
   punchScale: 1.25
   punchDuration: 0.15
 --- !u!1 &1437845968
@@ -774,7 +802,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1437845970}
-  - component: {fileID: 1437845969}
+  - component: {fileID: 1437845971}
   m_Layer: 0
   m_Name: CollectibleSpawner
   m_TagString: Untagged
@@ -782,21 +810,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1437845969
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1437845968}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bf285f6af9316754db28ff0cbf56d6f4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  collectiblePrefab: {fileID: 8210787255822603150, guid: d20206acdf8025e49baffe5c25c46026, type: 3}
-  spawnInterval: 1.5
-  spawnY: 5.5
 --- !u!4 &1437845970
 Transform:
   m_ObjectHideFlags: 0
@@ -812,6 +825,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1437845971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437845968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b62099e131792498b2f24e93f2bc61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Project.Gameplay.ItemSpawner
+  itemPrefab: {fileID: 7353314272340494923, guid: d20206acdf8025e49baffe5c25c46026, type: 3}
+  spawnInterval: 1.5
+  spawnY: 5.5
 --- !u!1 &1573108611
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,28 +1,17 @@
 using System.Collections;
-using TMPro;
 using UnityEngine;
 
 namespace Project.UI
 {
-    public sealed class ScoreView : MonoBehaviour
+    public sealed class ScalePunch : MonoBehaviour
     {
-        [SerializeField] private TMP_Text scoreText;
         [SerializeField] private float punchScale = 1.25f;
         [SerializeField] private float punchDuration = 0.15f;
 
         private Coroutine _punchRoutine;
-        private bool _isInitialized;
 
-        public void SetScore(int score)
+        public void Play()
         {
-            scoreText.SetText("Score: {0}", score);
-
-            if (!_isInitialized)
-            {
-                _isInitialized = true;
-                return;
-            }
-
             if (_punchRoutine != null)
             {
                 StopCoroutine(_punchRoutine);
@@ -39,12 +28,11 @@ namespace Project.UI
                 _punchRoutine = null;
             }
 
-            scoreText.rectTransform.localScale = Vector3.one;
+            transform.localScale = Vector3.one;
         }
 
         private IEnumerator PunchRoutine()
         {
-            Transform target = scoreText.rectTransform;
             Vector3 peakScale = Vector3.one * punchScale;
             float halfDuration = punchDuration * 0.5f;
 
@@ -52,7 +40,7 @@ namespace Project.UI
             while (elapsed < halfDuration)
             {
                 elapsed += Time.deltaTime;
-                target.localScale = Vector3.Lerp(Vector3.one, peakScale, elapsed / halfDuration);
+                transform.localScale = Vector3.Lerp(Vector3.one, peakScale, elapsed / halfDuration);
                 yield return null;
             }
 
@@ -60,11 +48,11 @@ namespace Project.UI
             while (elapsed < halfDuration)
             {
                 elapsed += Time.deltaTime;
-                target.localScale = Vector3.Lerp(peakScale, Vector3.one, elapsed / halfDuration);
+                transform.localScale = Vector3.Lerp(peakScale, Vector3.one, elapsed / halfDuration);
                 yield return null;
             }
 
-            target.localScale = Vector3.one;
+            transform.localScale = Vector3.one;
             _punchRoutine = null;
         }
     }
