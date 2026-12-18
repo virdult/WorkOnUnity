@@ -22,5 +22,9 @@
     "damage": 1,
     "fallSpeed": 3.5,
     "despawnY": -6.0
+  },
+  "ui": {
+    "scoreFormat": "Score: {0}",
+    "healthFormat": "Health: {0}"
   }
 }

@@ -12,10 +12,12 @@ namespace Project.Core
         [SerializeField] private ItemSpawner obstacleSpawner;
         [SerializeField] private CounterView scoreView;
         [SerializeField] private CounterView healthView;
+        [SerializeField] private GameFlowView gameFlowView;
 
         private GameConfig _config;
         private ScoreModel _scoreModel;
         private HealthModel _healthModel;
+        private GameState _state;
 
         private void Awake()
         {
@@ -33,6 +35,9 @@ namespace Project.Core
             playerCollector.OnObstacleHit += HandleObstacleHit;
             _healthModel.OnHealthChanged += healthView.SetValue;
             _healthModel.OnDied += HandlePlayerDied;
+
+            gameFlowView.OnPlayClicked += StartRun;
+            gameFlowView.OnRestartClicked += StartRun;
         }
 
         private void Start()
@@ -42,6 +47,41 @@ namespace Project.Core
                 _config.player.maxSpeed,
                 _config.player.tiltFactor
             );
+
+            scoreView.Configure(_config.ui.scoreFormat);
+            healthView.Configure(_config.ui.healthFormat);
+            gameFlowView.Configure(_config.ui.scoreFormat);
+
+            playerCollector.enabled = false;
+            _state = GameState.MainMenu;
+            gameFlowView.ShowMainMenu();
+        }
+
+        private void OnDisable()
+        {
+            playerCollector.OnItemCollected -= HandleItemCollected;
+            _scoreModel.OnScoreChanged -= scoreView.SetValue;
+
+            playerCollector.OnObstacleHit -= HandleObstacleHit;
+            _healthModel.OnHealthChanged -= healthView.SetValue;
+            _healthModel.OnDied -= HandlePlayerDied;
+
+            gameFlowView.OnPlayClicked -= StartRun;
+            gameFlowView.OnRestartClicked -= StartRun;
+        }
+
+        private void StartRun()
+        {
+            if (_state == GameState.Playing) return;
+
+            _state = GameState.Playing;
+            gameFlowView.ShowPlaying();
+
+            _scoreModel.Reset();
+            _healthModel.Reset();
+
+            playerCollector.ResetState();
+            playerCollector.enabled = true;
 
             collectibleSpawner.Configure(
                 _config.collectibleSpawner.spawnInterval,
@@ -56,29 +96,29 @@ namespace Project.Core
                 _config.obstacle.fallSpeed,
                 _config.obstacle.despawnY
             );
-
-            scoreView.SetValue(_scoreModel.CurrentScore);
-            healthView.SetValue(_healthModel.CurrentHealth);
         }
 
-        private void OnDisable()
+        private void HandleItemCollected()
         {
-            playerCollector.OnItemCollected -= HandleItemCollected;
-            _scoreModel.OnScoreChanged -= scoreView.SetValue;
-
-            playerCollector.OnObstacleHit -= HandleObstacleHit;
-            _healthModel.OnHealthChanged -= healthView.SetValue;
-            _healthModel.OnDied -= HandlePlayerDied;
+            if (_state != GameState.Playing) return;
+            _scoreModel.AddScore(_config.collectible.pointValue);
         }
 
-        private void HandleItemCollected() => _scoreModel.AddScore(_config.collectible.pointValue);
-        private void HandleObstacleHit() => _healthModel.TakeDamage(_config.obstacle.damage);
+        private void HandleObstacleHit()
+        {
+            if (_state != GameState.Playing) return;
+            _healthModel.TakeDamage(_config.obstacle.damage);
+        }
 
         private void HandlePlayerDied()
         {
+            if (_state != GameState.Playing) return;
+
+            _state = GameState.GameOver;
             playerCollector.enabled = false;
             collectibleSpawner.StopAndClear();
             obstacleSpawner.StopAndClear();
+            gameFlowView.ShowGameOver(_scoreModel.CurrentScore);
         }
     }
 }

@@ -7,9 +7,9 @@ namespace Project.UI
     public sealed class CounterView : MonoBehaviour
     {
         [SerializeField] private TMP_Text valueText;
-        [SerializeField] private string format = "Score: {0}";
 
         private ScalePunch _scalePunch;
+        private string _format;
         private bool _isInitialized;
 
         private void Awake()
@@ -17,9 +17,14 @@ namespace Project.UI
             _scalePunch = GetComponent<ScalePunch>();
         }
 
+        public void Configure(string format)
+        {
+            _format = format;
+        }
+
         public void SetValue(int value)
         {
-            valueText.SetText(format, value);
+            valueText.SetText(_format, value);
 
             if (!_isInitialized)
             {

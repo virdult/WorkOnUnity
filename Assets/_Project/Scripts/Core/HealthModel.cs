@@ -4,13 +4,16 @@ namespace Project.Core
 {
     public sealed class HealthModel
     {
+        private readonly int _initialHealth;
+
         public int CurrentHealth { get; private set; }
         public event Action<int> OnHealthChanged;
         public event Action OnDied;
 
         public HealthModel(int initialHealth)
         {
-            CurrentHealth = Math.Max(0, initialHealth);
+            _initialHealth = Math.Max(0, initialHealth);
+            CurrentHealth = _initialHealth;
         }
 
         public void TakeDamage(int amount)
@@ -24,6 +27,12 @@ namespace Project.Core
             {
                 OnDied?.Invoke();
             }
+        }
+
+        public void Reset()
+        {
+            CurrentHealth = _initialHealth;
+            OnHealthChanged?.Invoke(CurrentHealth);
         }
     }
 }

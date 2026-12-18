@@ -14,6 +14,7 @@ namespace Project.Gameplay
         private float _currentVelocityX;
         private float _dragOffsetX;
         private bool _isDragging;
+        private Vector3 _startPosition;
 
         public event Action OnItemCollected;
         public event Action OnObstacleHit;
@@ -24,6 +25,7 @@ namespace Project.Gameplay
             float halfScreenWidth = _mainCamera.ViewportToWorldPoint(new Vector3(1f, 0f, 0f)).x;
             float halfPlayerWidth = GetComponent<SpriteRenderer>().bounds.extents.x;
             _maxX = halfScreenWidth - halfPlayerWidth;
+            _startPosition = transform.position;
         }
 
         public void Configure(float smoothTime, float maxSpeed, float tiltFactor)
@@ -66,6 +68,14 @@ namespace Project.Gameplay
             transform.position = pos;
 
             transform.rotation = Quaternion.Euler(0f, 0f, -_currentVelocityX * _tiltFactor);
+        }
+
+        public void ResetState()
+        {
+            _currentVelocityX = 0f;
+            _dragOffsetX = 0f;
+            _isDragging = false;
+            transform.SetPositionAndRotation(_startPosition, Quaternion.identity);
         }
 
         private float ScreenToWorldX(Vector2 screenPosition)

@@ -13,5 +13,11 @@ namespace Project.Core
             CurrentScore += amount;
             OnScoreChanged?.Invoke(CurrentScore);
         }
+
+        public void Reset()
+        {
+            CurrentScore = 0;
+            OnScoreChanged?.Invoke(CurrentScore);
+        }
     }
 }

@@ -11,6 +11,7 @@ namespace Project.Core
         public SpawnerConfig obstacleSpawner;
         public CollectibleConfig collectible;
         public ObstacleConfig obstacle;
+        public UiConfig ui;
     }
 
     [Serializable]
@@ -42,5 +43,12 @@ namespace Project.Core
         public int damage;
         public float fallSpeed;
         public float despawnY;
+    }
+
+    [Serializable]
+    public struct UiConfig
+    {
+        public string scoreFormat;
+        public string healthFormat;
     }
 }
