@@ -8,8 +8,10 @@ namespace Project.Core
         public int startingHealth;
         public PlayerConfig player;
         public SpawnerConfig collectibleSpawner;
+        public SpawnerConfig bonusSpawner;
         public SpawnerConfig obstacleSpawner;
         public CollectibleConfig collectible;
+        public CollectibleConfig bonusCollectible;
         public ObstacleConfig obstacle;
         public UiConfig ui;
     }

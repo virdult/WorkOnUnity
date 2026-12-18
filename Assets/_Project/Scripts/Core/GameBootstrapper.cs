@@ -9,6 +9,7 @@ namespace Project.Core
         [SerializeField] private TextAsset configJson;
         [SerializeField] private PlayerCollector playerCollector;
         [SerializeField] private ItemSpawner collectibleSpawner;
+        [SerializeField] private ItemSpawner bonusSpawner;
         [SerializeField] private ItemSpawner obstacleSpawner;
         [SerializeField] private CounterView scoreView;
         [SerializeField] private CounterView healthView;
@@ -90,6 +91,13 @@ namespace Project.Core
                 _config.collectible.despawnY
             );
 
+            bonusSpawner.Configure(
+                _config.bonusSpawner.spawnInterval,
+                _config.bonusSpawner.spawnY,
+                _config.bonusCollectible.fallSpeed,
+                _config.bonusCollectible.despawnY
+            );
+
             obstacleSpawner.Configure(
                 _config.obstacleSpawner.spawnInterval,
                 _config.obstacleSpawner.spawnY,
@@ -98,10 +106,15 @@ namespace Project.Core
             );
         }
 
-        private void HandleItemCollected()
+        private void HandleItemCollected(CollectibleType type)
         {
             if (_state != GameState.Playing) return;
-            _scoreModel.AddScore(_config.collectible.pointValue);
+
+            int points = type == CollectibleType.Bonus
+                ? _config.bonusCollectible.pointValue
+                : _config.collectible.pointValue;
+
+            _scoreModel.AddScore(points);
         }
 
         private void HandleObstacleHit()
@@ -117,6 +130,7 @@ namespace Project.Core
             _state = GameState.GameOver;
             playerCollector.enabled = false;
             collectibleSpawner.StopAndClear();
+            bonusSpawner.StopAndClear();
             obstacleSpawner.StopAndClear();
             gameFlowView.ShowGameOver(_scoreModel.CurrentScore);
         }

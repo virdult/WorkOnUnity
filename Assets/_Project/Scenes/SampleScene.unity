@@ -119,6 +119,51 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &10268368
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 10268370}
+  - component: {fileID: 10268369}
+  m_Layer: 0
+  m_Name: CollectibleSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &10268369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10268368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b62099e131792498b2f24e93f2bc61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Project.Gameplay.ItemSpawner
+  itemPrefab: {fileID: 7353314272340494923, guid: d20206acdf8025e49baffe5c25c46026, type: 3}
+--- !u!4 &10268370
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10268368}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &104720330
 GameObject:
   m_ObjectHideFlags: 0
@@ -468,6 +513,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 386151416}
+  - component: {fileID: 386151417}
   m_Layer: 5
   m_Name: HudPanel
   m_TagString: Untagged
@@ -497,6 +543,18 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &386151417
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 386151415}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a01742c6a4c15cf4591b5516d9d227e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SafeAreaFitter
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1062,7 +1120,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Core
   configJson: {fileID: 4900000, guid: a55fd2723ca208f4590933cda3758ade, type: 3}
   playerCollector: {fileID: 1643755484}
-  collectibleSpawner: {fileID: 1437845971}
+  collectibleSpawner: {fileID: 10268369}
+  bonusSpawner: {fileID: 1437845971}
   obstacleSpawner: {fileID: 816989756}
   scoreView: {fileID: 895393715}
   healthView: {fileID: 1113768824}
@@ -1147,11 +1206,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 386151416}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -150, y: -100}
-  m_SizeDelta: {x: 300, y: 50}
-  m_Pivot: {x: 0.5, y: 1}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 40, y: -30}
+  m_SizeDelta: {x: 420, y: 100}
+  m_Pivot: {x: 0, y: 1}
 --- !u!114 &895393713
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1206,7 +1265,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1354,7 +1413,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1416,11 +1475,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 386151416}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 250, y: -100}
-  m_SizeDelta: {x: 400, y: 50}
-  m_Pivot: {x: 0.5, y: 1}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -40, y: -30}
+  m_SizeDelta: {x: 420, y: 100}
+  m_Pivot: {x: 1, y: 1}
 --- !u!114 &1113768824
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1581,7 +1640,7 @@ GameObject:
   - component: {fileID: 1437845970}
   - component: {fileID: 1437845971}
   m_Layer: 0
-  m_Name: CollectibleSpawner
+  m_Name: BonusSpawner
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1614,7 +1673,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51b62099e131792498b2f24e93f2bc61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Project.Gameplay.ItemSpawner
-  itemPrefab: {fileID: 7353314272340494923, guid: d20206acdf8025e49baffe5c25c46026, type: 3}
+  itemPrefab: {fileID: 2762883147982662523, guid: cbad5fa618405444ba08f5e915705842, type: 3}
 --- !u!1 &1573108611
 GameObject:
   m_ObjectHideFlags: 0
@@ -2362,8 +2421,9 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 619394802}
   - {fileID: 1643755483}
-  - {fileID: 1437845970}
   - {fileID: 1573108615}
   - {fileID: 1628150052}
   - {fileID: 711349547}
   - {fileID: 816989755}
+  - {fileID: 1437845970}
+  - {fileID: 10268370}

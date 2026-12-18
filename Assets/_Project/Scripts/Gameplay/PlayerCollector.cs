@@ -7,6 +7,7 @@ namespace Project.Gameplay
     public sealed class PlayerCollector : MonoBehaviour
     {
         private Camera _mainCamera;
+        private Vector3 _startPosition;
         private float _smoothTime;
         private float _maxSpeed;
         private float _tiltFactor;
@@ -14,18 +15,17 @@ namespace Project.Gameplay
         private float _currentVelocityX;
         private float _dragOffsetX;
         private bool _isDragging;
-        private Vector3 _startPosition;
 
-        public event Action OnItemCollected;
+        public event Action<CollectibleType> OnItemCollected;
         public event Action OnObstacleHit;
 
         private void Awake()
         {
             _mainCamera = Camera.main;
+            _startPosition = transform.position;
             float halfScreenWidth = _mainCamera.ViewportToWorldPoint(new Vector3(1f, 0f, 0f)).x;
             float halfPlayerWidth = GetComponent<SpriteRenderer>().bounds.extents.x;
             _maxX = halfScreenWidth - halfPlayerWidth;
-            _startPosition = transform.position;
         }
 
         public void Configure(float smoothTime, float maxSpeed, float tiltFactor)
@@ -33,6 +33,14 @@ namespace Project.Gameplay
             _smoothTime = smoothTime;
             _maxSpeed = maxSpeed;
             _tiltFactor = tiltFactor;
+        }
+
+        public void ResetState()
+        {
+            _currentVelocityX = 0f;
+            _dragOffsetX = 0f;
+            _isDragging = false;
+            transform.SetPositionAndRotation(_startPosition, Quaternion.identity);
         }
 
         private void Update()
@@ -70,14 +78,6 @@ namespace Project.Gameplay
             transform.rotation = Quaternion.Euler(0f, 0f, -_currentVelocityX * _tiltFactor);
         }
 
-        public void ResetState()
-        {
-            _currentVelocityX = 0f;
-            _dragOffsetX = 0f;
-            _isDragging = false;
-            transform.SetPositionAndRotation(_startPosition, Quaternion.identity);
-        }
-
         private float ScreenToWorldX(Vector2 screenPosition)
         {
             float zDepth = -_mainCamera.transform.position.z;
@@ -89,10 +89,11 @@ namespace Project.Gameplay
             if (!enabled) return;
             if (!other.TryGetComponent(out FallingItem falling)) return;
 
-            if (other.TryGetComponent(out Collectible _))
+            if (other.TryGetComponent(out Collectible collectible))
             {
+                CollectibleType type = collectible.Type;
                 falling.ReturnToPool();
-                OnItemCollected?.Invoke();
+                OnItemCollected?.Invoke(type);
             }
             else if (other.TryGetComponent(out Obstacle _))
             {

@@ -9,6 +9,10 @@
     "spawnInterval": 1.5,
     "spawnY": 5.5
   },
+  "bonusSpawner": {
+    "spawnInterval": 4.3,
+    "spawnY": 5.5
+  },
   "obstacleSpawner": {
     "spawnInterval": 2.1,
     "spawnY": 5.5
@@ -16,6 +20,11 @@
   "collectible": {
     "pointValue": 10,
     "fallSpeed": 3.0,
+    "despawnY": -6.0
+  },
+  "bonusCollectible": {
+    "pointValue": 30,
+    "fallSpeed": 4.8,
     "despawnY": -6.0
   },
   "obstacle": {
