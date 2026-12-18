@@ -4,6 +4,7 @@ namespace Project.Core
     {
         MainMenu,
         Playing,
+        Extracting,
         GameOver
     }
 }

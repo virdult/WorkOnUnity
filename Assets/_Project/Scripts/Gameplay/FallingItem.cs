@@ -3,24 +3,50 @@ using UnityEngine;
 
 namespace Project.Gameplay
 {
+    [RequireComponent(typeof(SpriteRenderer))]
     public sealed class FallingItem : MonoBehaviour
     {
+        private SpriteRenderer _spriteRenderer;
         private Action<FallingItem> _releaseCallback;
-        private float _fallSpeed;
+        private Func<float> _getSpeedMultiplier;
+        private float _baseFallSpeed;
         private float _despawnY;
         private bool _isReleased;
 
-        public void Initialize(Action<FallingItem> releaseCallback, float fallSpeed, float despawnY)
+        public SpriteRenderer SpriteRenderer => _spriteRenderer;
+
+        private void Awake()
+        {
+            _spriteRenderer = GetComponent<SpriteRenderer>();
+        }
+
+        public void Initialize(
+            Action<FallingItem> releaseCallback,
+            float baseFallSpeed,
+            float despawnY,
+            Func<float> getSpeedMultiplier)
         {
             _releaseCallback = releaseCallback;
-            _fallSpeed = fallSpeed;
+            _baseFallSpeed = baseFallSpeed;
             _despawnY = despawnY;
+            _getSpeedMultiplier = getSpeedMultiplier;
             _isReleased = false;
+        }
+
+        public void SetBaseFallSpeed(float baseFallSpeed) => _baseFallSpeed = baseFallSpeed;
+
+        public void SetScale(float scale) => transform.localScale = Vector3.one * scale;
+
+        public void ApplyVisual(float scale, Color color)
+        {
+            transform.localScale = Vector3.one * scale;
+            _spriteRenderer.color = color;
         }
 
         private void Update()
         {
-            transform.Translate(Vector3.down * (_fallSpeed * Time.deltaTime));
+            float multiplier = _getSpeedMultiplier != null ? _getSpeedMultiplier() : 1f;
+            transform.Translate(Vector3.down * (_baseFallSpeed * multiplier * Time.deltaTime));
 
             if (transform.position.y < _despawnY)
             {

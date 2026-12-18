@@ -1,5 +1,4 @@
 using System;
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Pool;
@@ -13,43 +12,51 @@ namespace Project.Gameplay
         private readonly List<FallingItem> _activeItems = new();
         private ObjectPool<FallingItem> _pool;
         private Action<FallingItem> _releaseCallback;
-        private WaitForSeconds _waitInterval;
-        private Coroutine _spawnRoutine;
-        private float _spawnMaxX;
+        private Action<FallingItem> _onItemSpawned;
+        private Func<float> _getSpeedMultiplier;
+        private float _halfScreenWidth;
+        private float _spawnInterval;
+        private float _spawnTimer;
         private float _spawnY;
-        private float _fallSpeed;
+        private float _baseFallSpeed;
         private float _despawnY;
-        private bool _isConfigured;
+        private bool _isSpawning;
+
+        public int ActiveCount => _activeItems.Count;
 
         private void Awake()
         {
-            float halfScreenWidth = Camera.main.ViewportToWorldPoint(new Vector3(1f, 0f, 0f)).x;
-            SpriteRenderer prefabRenderer = itemPrefab.GetComponent<SpriteRenderer>();
-            float halfItemWidth = prefabRenderer.sprite.bounds.extents.x * Mathf.Abs(itemPrefab.transform.localScale.x);
-            _spawnMaxX = halfScreenWidth - halfItemWidth;
-
+            _halfScreenWidth = Camera.main.ViewportToWorldPoint(new Vector3(1f, 0f, 0f)).x;
             _pool = new ObjectPool<FallingItem>(CreateItem, OnTakeFromPool, OnReturnedToPool, OnDestroyItem);
             _releaseCallback = _pool.Release;
         }
 
-        public void Configure(float spawnInterval, float spawnY, float fallSpeed, float despawnY)
+        public void Configure(
+            float spawnInterval,
+            float spawnY,
+            float baseFallSpeed,
+            float despawnY,
+            Func<float> getSpeedMultiplier,
+            Action<FallingItem> onItemSpawned = null)
         {
-            _waitInterval = new WaitForSeconds(spawnInterval);
+            _spawnInterval = Mathf.Max(0.05f, spawnInterval);
+            _spawnTimer = _spawnInterval;
             _spawnY = spawnY;
-            _fallSpeed = fallSpeed;
+            _baseFallSpeed = baseFallSpeed;
             _despawnY = despawnY;
-            _isConfigured = true;
+            _getSpeedMultiplier = getSpeedMultiplier;
+            _onItemSpawned = onItemSpawned;
+            _isSpawning = true;
+        }
 
-            if (isActiveAndEnabled)
-            {
-                StartSpawning();
-            }
+        public void StopSpawning()
+        {
+            _isSpawning = false;
         }
 
         public void StopAndClear()
         {
-            _isConfigured = false;
-            StopSpawning();
+            _isSpawning = false;
 
             for (int i = _activeItems.Count - 1; i >= 0; i--)
             {
@@ -59,37 +66,16 @@ namespace Project.Gameplay
             _pool.Clear();
         }
 
-        private void OnEnable()
+        private void Update()
         {
-            if (_isConfigured)
+            if (!_isSpawning) return;
+
+            float multiplier = _getSpeedMultiplier != null ? _getSpeedMultiplier() : 1f;
+            _spawnTimer -= Time.deltaTime * multiplier;
+
+            if (_spawnTimer <= 0f)
             {
-                StartSpawning();
-            }
-        }
-
-        private void OnDisable()
-        {
-            StopSpawning();
-        }
-
-        private void StartSpawning()
-        {
-            if (_spawnRoutine != null) return;
-            _spawnRoutine = StartCoroutine(SpawnLoop());
-        }
-
-        private void StopSpawning()
-        {
-            if (_spawnRoutine == null) return;
-            StopCoroutine(_spawnRoutine);
-            _spawnRoutine = null;
-        }
-
-        private IEnumerator SpawnLoop()
-        {
-            while (true)
-            {
-                yield return _waitInterval;
+                _spawnTimer += _spawnInterval;
                 SpawnOne();
             }
         }
@@ -97,9 +83,15 @@ namespace Project.Gameplay
         private void SpawnOne()
         {
             FallingItem item = _pool.Get();
-            float randomX = UnityEngine.Random.Range(-_spawnMaxX, _spawnMaxX);
-            item.transform.SetPositionAndRotation(new Vector3(randomX, _spawnY, 0f), Quaternion.identity);
-            item.Initialize(_releaseCallback, _fallSpeed, _despawnY);
+            item.Initialize(_releaseCallback, _baseFallSpeed, _despawnY, _getSpeedMultiplier);
+            item.transform.rotation = Quaternion.identity;
+
+            _onItemSpawned?.Invoke(item);
+
+            float halfItemWidth = item.SpriteRenderer.bounds.extents.x;
+            float maxX = Mathf.Max(0f, _halfScreenWidth - halfItemWidth);
+            float randomX = UnityEngine.Random.Range(-maxX, maxX);
+            item.transform.position = new Vector3(randomX, _spawnY, 0f);
         }
 
         private FallingItem CreateItem() => Instantiate(itemPrefab, transform);

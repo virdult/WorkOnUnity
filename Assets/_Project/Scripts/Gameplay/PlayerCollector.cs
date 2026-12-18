@@ -1,4 +1,5 @@
 using System;
+using Project.Core;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -16,7 +17,7 @@ namespace Project.Gameplay
         private float _dragOffsetX;
         private bool _isDragging;
 
-        public event Action<CollectibleType> OnItemCollected;
+        public event Action<ResourceType, int> OnItemCollected;
         public event Action OnObstacleHit;
 
         private void Awake()
@@ -91,9 +92,10 @@ namespace Project.Gameplay
 
             if (other.TryGetComponent(out Collectible collectible))
             {
-                CollectibleType type = collectible.Type;
+                ResourceType type = collectible.Type;
+                int amount = collectible.Amount;
                 falling.ReturnToPool();
-                OnItemCollected?.Invoke(type);
+                OnItemCollected?.Invoke(type, amount);
             }
             else if (other.TryGetComponent(out Obstacle _))
             {

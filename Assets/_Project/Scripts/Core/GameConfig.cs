@@ -6,12 +6,12 @@ namespace Project.Core
     public sealed class GameConfig
     {
         public int startingHealth;
+        public float resourceDespawnY;
         public PlayerConfig player;
-        public SpawnerConfig collectibleSpawner;
-        public SpawnerConfig bonusSpawner;
+        public SpawnerConfig resourceSpawner;
         public SpawnerConfig obstacleSpawner;
-        public CollectibleConfig collectible;
-        public CollectibleConfig bonusCollectible;
+        public SpeedRampConfig speedRamp;
+        public ResourceDropConfig[] resources;
         public ObstacleConfig obstacle;
         public UiConfig ui;
     }
@@ -32,11 +32,21 @@ namespace Project.Core
     }
 
     [Serializable]
-    public struct CollectibleConfig
+    public struct SpeedRampConfig
     {
-        public int pointValue;
+        public float speedPerItem;
+        public float maxSpeedMultiplier;
+    }
+
+    [Serializable]
+    public struct ResourceDropConfig
+    {
+        public string id;
+        public float chance;
+        public int amount;
         public float fallSpeed;
-        public float despawnY;
+        public float scale;
+        public string colorHex;
     }
 
     [Serializable]
@@ -44,13 +54,23 @@ namespace Project.Core
     {
         public int damage;
         public float fallSpeed;
+        public float scale;
         public float despawnY;
     }
 
     [Serializable]
     public struct UiConfig
     {
-        public string scoreFormat;
+        public string woodFormat;
+        public string stoneFormat;
+        public string foodFormat;
         public string healthFormat;
+        public string lostSummaryFormat;
+        public string gameOverTitle;
+        public string extractedTitle;
+        public string bankedSummaryFormat;
+        public string bankDisplayFormat;
+        public string leaveButtonText;
+        public string extractingButtonText;
     }
 }

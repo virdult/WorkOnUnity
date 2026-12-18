@@ -1,39 +1,74 @@
 {
   "startingHealth": 3,
+  "resourceDespawnY": -6.0,
   "player": {
     "smoothTime": 0.05,
     "maxSpeed": 25.0,
     "tiltFactor": 1.5
   },
-  "collectibleSpawner": {
-    "spawnInterval": 1.5,
-    "spawnY": 5.5
-  },
-  "bonusSpawner": {
-    "spawnInterval": 4.3,
+  "resourceSpawner": {
+    "spawnInterval": 1.0,
     "spawnY": 5.5
   },
   "obstacleSpawner": {
-    "spawnInterval": 2.1,
+    "spawnInterval": 1.7,
     "spawnY": 5.5
   },
-  "collectible": {
-    "pointValue": 10,
-    "fallSpeed": 3.0,
-    "despawnY": -6.0
+  "speedRamp": {
+    "speedPerItem": 0.04,
+    "maxSpeedMultiplier": 2.5
   },
-  "bonusCollectible": {
-    "pointValue": 30,
-    "fallSpeed": 4.8,
-    "despawnY": -6.0
-  },
+  "resources": [
+    {
+      "id": "Wood",
+      "chance": 0.40,
+      "amount": 1,
+      "fallSpeed": 4.2,
+      "scale": 0.50,
+      "colorHex": "#3DA35D"
+    },
+    {
+      "id": "Stone",
+      "chance": 0.30,
+      "amount": 1,
+      "fallSpeed": 5.0,
+      "scale": 0.45,
+      "colorHex": "#62656A"
+    },
+    {
+      "id": "Food",
+      "chance": 0.30,
+      "amount": 1,
+      "fallSpeed": 4.5,
+      "scale": 0.42,
+      "colorHex": "#E84393"
+    },
+    {
+      "id": "Iron",
+      "chance": 0.00,
+      "amount": 1,
+      "fallSpeed": 5.8,
+      "scale": 0.38,
+      "colorHex": "#FFFFFF"
+    }
+  ],
   "obstacle": {
     "damage": 1,
-    "fallSpeed": 3.5,
+    "fallSpeed": 4.8,
+    "scale": 0.55,
     "despawnY": -6.0
   },
   "ui": {
-    "scoreFormat": "Score: {0}",
-    "healthFormat": "Health: {0}"
+    "woodFormat": "Wood: {0}",
+    "stoneFormat": "Stone: {0}",
+    "foodFormat": "Food: {0}",
+    "healthFormat": "Health: {0}",
+    "lostSummaryFormat": "Lost {0} items",
+    "gameOverTitle": "GAME OVER",
+    "extractedTitle": "SAFE RETURN",
+    "bankedSummaryFormat": "Banked: W+{0}  S+{1}  F+{2}  I+{3}",
+    "bankDisplayFormat": "Bank: W:{0}  S:{1}  F:{2}  I:{3}",
+    "leaveButtonText": "LEAVE",
+    "extractingButtonText": "LEAVING..."
   }
 }

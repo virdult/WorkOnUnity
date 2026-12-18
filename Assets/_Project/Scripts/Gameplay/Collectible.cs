@@ -1,18 +1,21 @@
+using Project.Core;
 using UnityEngine;
 
 namespace Project.Gameplay
 {
-    public enum CollectibleType
-    {
-        Standard,
-        Bonus
-    }
-
     [RequireComponent(typeof(FallingItem))]
     public sealed class Collectible : MonoBehaviour
     {
-        [SerializeField] private CollectibleType type = CollectibleType.Standard;
+        private ResourceType _type;
+        private int _amount;
 
-        public CollectibleType Type => type;
+        public ResourceType Type => _type;
+        public int Amount => _amount;
+
+        public void Configure(ResourceType type, int amount)
+        {
+            _type = type;
+            _amount = amount;
+        }
     }
 }
