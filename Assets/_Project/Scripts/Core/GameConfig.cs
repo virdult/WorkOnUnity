@@ -8,6 +8,7 @@ namespace Project.Core
         public int startingHealth;
         public float resourceDespawnY;
         public PlayerConfig player;
+        public PlayerVisualConfig playerVisual;
         public SpawnerConfig resourceSpawner;
         public SpawnerConfig obstacleSpawner;
         public SpeedRampConfig speedRamp;
@@ -21,7 +22,13 @@ namespace Project.Core
     {
         public float smoothTime;
         public float maxSpeed;
-        public float tiltFactor;
+    }
+
+    [Serializable]
+    public struct PlayerVisualConfig
+    {
+        public float animFps;
+        public int[] cartThresholds;
     }
 
     [Serializable]
@@ -34,7 +41,7 @@ namespace Project.Core
     [Serializable]
     public struct SpeedRampConfig
     {
-        public float speedPerItem;
+        public float secondsToMaxSpeed;
         public float maxSpeedMultiplier;
     }
 

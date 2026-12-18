@@ -3,8 +3,11 @@
   "resourceDespawnY": -6.0,
   "player": {
     "smoothTime": 0.05,
-    "maxSpeed": 25.0,
-    "tiltFactor": 1.5
+    "maxSpeed": 25.0
+  },
+  "playerVisual": {
+    "animFps": 4.0,
+    "cartThresholds": [5, 12, 20]
   },
   "resourceSpawner": {
     "spawnInterval": 1.0,
@@ -15,8 +18,8 @@
     "spawnY": 5.5
   },
   "speedRamp": {
-    "speedPerItem": 0.04,
-    "maxSpeedMultiplier": 2.5
+    "secondsToMaxSpeed": 90.0,
+    "maxSpeedMultiplier": 2.0
   },
   "resources": [
     {
@@ -24,7 +27,7 @@
       "chance": 0.40,
       "amount": 1,
       "fallSpeed": 4.2,
-      "scale": 0.50,
+      "scale": 0.60,
       "colorHex": "#3DA35D"
     },
     {
@@ -32,7 +35,7 @@
       "chance": 0.30,
       "amount": 1,
       "fallSpeed": 5.0,
-      "scale": 0.45,
+      "scale": 0.60,
       "colorHex": "#62656A"
     },
     {
@@ -40,7 +43,7 @@
       "chance": 0.30,
       "amount": 1,
       "fallSpeed": 4.5,
-      "scale": 0.42,
+      "scale": 2.00,
       "colorHex": "#E84393"
     },
     {
@@ -48,7 +51,7 @@
       "chance": 0.00,
       "amount": 1,
       "fallSpeed": 5.8,
-      "scale": 0.38,
+      "scale": 0.60,
       "colorHex": "#FFFFFF"
     }
   ],
@@ -59,9 +62,9 @@
     "despawnY": -6.0
   },
   "ui": {
-    "woodFormat": "Wood: {0}",
-    "stoneFormat": "Stone: {0}",
-    "foodFormat": "Food: {0}",
+    "woodFormat": "{0}",
+    "stoneFormat": "{0}",
+    "foodFormat": "{0}",
     "healthFormat": "Health: {0}",
     "lostSummaryFormat": "Lost {0} items",
     "gameOverTitle": "GAME OVER",

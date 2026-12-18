@@ -11,7 +11,6 @@ namespace Project.Gameplay
         private Vector3 _startPosition;
         private float _smoothTime;
         private float _maxSpeed;
-        private float _tiltFactor;
         private float _maxX;
         private float _currentVelocityX;
         private float _dragOffsetX;
@@ -29,11 +28,10 @@ namespace Project.Gameplay
             _maxX = halfScreenWidth - halfPlayerWidth;
         }
 
-        public void Configure(float smoothTime, float maxSpeed, float tiltFactor)
+        public void Configure(float smoothTime, float maxSpeed)
         {
             _smoothTime = smoothTime;
             _maxSpeed = maxSpeed;
-            _tiltFactor = tiltFactor;
         }
 
         public void ResetState()
@@ -75,8 +73,6 @@ namespace Project.Gameplay
             Vector3 pos = transform.position;
             pos.x = nextX;
             transform.position = pos;
-
-            transform.rotation = Quaternion.Euler(0f, 0f, -_currentVelocityX * _tiltFactor);
         }
 
         private float ScreenToWorldX(Vector2 screenPosition)

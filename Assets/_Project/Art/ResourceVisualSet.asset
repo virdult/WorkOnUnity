@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea6f75b8243812648913a3375202a79d, type: 3}
+  m_Name: ResourceVisualSet
+  m_EditorClassIdentifier: Assembly-CSharp::Project.Gameplay.ResourceVisualSet
+  entries:
+  - type: 0
+    dropSprite: {fileID: 21300000, guid: 63c138601d901654d8f0432ec7000434, type: 3}
+    iconSprite: {fileID: 21300000, guid: 7971e948515330141961cb779c623f04, type: 3}
+  - type: 1
+    dropSprite: {fileID: 21300000, guid: aa89de369cd43f6479b71cceebb66cc0, type: 3}
+    iconSprite: {fileID: 21300000, guid: 0c65c7adb38ca52418dfb64c12dd24aa, type: 3}
+  - type: 2
+    dropSprite: {fileID: 21300000, guid: c0d64178ed884a740964330a7811d0ce, type: 3}
+    iconSprite: {fileID: 21300000, guid: 18e27dadb07c5664dbd24e149f0295e6, type: 3}
+  - type: 3
+    dropSprite: {fileID: 21300000, guid: 40abc4d76e060e241b7fc9004b04e510, type: 3}
+    iconSprite: {fileID: 21300000, guid: 95a6f9c79b09b0a4981b1afe4f63f6f1, type: 3}

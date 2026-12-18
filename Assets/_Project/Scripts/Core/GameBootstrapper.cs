@@ -20,6 +20,8 @@ namespace Project.Core
 
         [SerializeField] private TextAsset configJson;
         [SerializeField] private PlayerCollector playerCollector;
+        [SerializeField] private CartCharacterView cartCharacterView;
+        [SerializeField] private ResourceVisualSet resourceVisualSet;
         [SerializeField] private ItemSpawner resourceSpawner;
         [SerializeField] private ItemSpawner obstacleSpawner;
         [SerializeField] private CounterView woodView;
@@ -37,6 +39,7 @@ namespace Project.Core
         private float _totalResourceWeight;
         private int _lastActiveDropIndex = -1;
         private float _currentSpeedMultiplier = 1f;
+        private float _elapsedRunTime;
         private GameState _state;
 
         private Func<float> _getSpeedMultiplier;
@@ -81,8 +84,12 @@ namespace Project.Core
         {
             playerCollector.Configure(
                 _config.player.smoothTime,
-                _config.player.maxSpeed,
-                _config.player.tiltFactor
+                _config.player.maxSpeed
+            );
+
+            cartCharacterView.Configure(
+                _config.playerVisual.animFps,
+                _config.playerVisual.cartThresholds
             );
 
             woodView.Configure(_config.ui.woodFormat);
@@ -126,8 +133,18 @@ namespace Project.Core
 
         private void Update()
         {
-            if (_state != GameState.Extracting) return;
-            CheckExtractionComplete();
+            if (_state == GameState.Playing)
+            {
+                _elapsedRunTime += Time.deltaTime;
+                float t = _config.speedRamp.secondsToMaxSpeed > 0f
+                    ? _elapsedRunTime / _config.speedRamp.secondsToMaxSpeed
+                    : 1f;
+                _currentSpeedMultiplier = Mathf.Lerp(1f, _config.speedRamp.maxSpeedMultiplier, t);
+            }
+            else if (_state == GameState.Extracting)
+            {
+                CheckExtractionComplete();
+            }
         }
 
         private void BuildDropTable()
@@ -189,6 +206,7 @@ namespace Project.Core
 
             _state = GameState.Playing;
             _currentSpeedMultiplier = 1f;
+            _elapsedRunTime = 0f;
             gameFlowView.ShowPlaying();
 
             _runInventory.Reset();
@@ -278,7 +296,8 @@ namespace Project.Core
             }
 
             item.SetBaseFallSpeed(drop.FallSpeed);
-            item.ApplyVisual(drop.Scale, drop.Color);
+            Sprite dropSprite = resourceVisualSet != null ? resourceVisualSet.GetDropSprite(drop.Type) : null;
+            item.ApplyVisual(drop.Scale, drop.Color, dropSprite);
         }
 
         private void ConfigureObstacleItem(FallingItem item)
@@ -324,11 +343,7 @@ namespace Project.Core
         private void HandleTotalChanged(int total)
         {
             if (!IsRunActive) return;
-
-            _currentSpeedMultiplier = Mathf.Min(
-                _config.speedRamp.maxSpeedMultiplier,
-                1f + total * _config.speedRamp.speedPerItem
-            );
+            cartCharacterView.SetCollectedCount(total);
         }
 
         private void HandleObstacleHit()

@@ -7,6 +7,7 @@ namespace Project.Gameplay
     public sealed class FallingItem : MonoBehaviour
     {
         private SpriteRenderer _spriteRenderer;
+        private Sprite _defaultSprite;
         private Action<FallingItem> _releaseCallback;
         private Func<float> _getSpeedMultiplier;
         private float _baseFallSpeed;
@@ -18,6 +19,7 @@ namespace Project.Gameplay
         private void Awake()
         {
             _spriteRenderer = GetComponent<SpriteRenderer>();
+            _defaultSprite = _spriteRenderer.sprite;
         }
 
         public void Initialize(
@@ -37,10 +39,20 @@ namespace Project.Gameplay
 
         public void SetScale(float scale) => transform.localScale = Vector3.one * scale;
 
-        public void ApplyVisual(float scale, Color color)
+        public void ApplyVisual(float scale, Color color, Sprite sprite = null)
         {
             transform.localScale = Vector3.one * scale;
-            _spriteRenderer.color = color;
+
+            if (sprite != null)
+            {
+                _spriteRenderer.sprite = sprite;
+                _spriteRenderer.color = Color.white;
+            }
+            else
+            {
+                _spriteRenderer.sprite = _defaultSprite;
+                _spriteRenderer.color = color;
+            }
         }
 
         private void Update()

@@ -1,0 +1,3773 @@
+fileFormatVersion: 2
+guid: 95a6f9c79b09b0a4981b1afe4f63f6f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5103231540499187363
+    second: Iron_0
+  - first:
+      213: -4478418702798568726
+    second: Iron_1
+  - first:
+      213: 227451707476249240
+    second: Iron_2
+  - first:
+      213: -4132161778587215141
+    second: Iron_3
+  - first:
+      213: 15252197083806277
+    second: Iron_4
+  - first:
+      213: 2572863544485404513
+    second: Iron_5
+  - first:
+      213: 8020688792819152277
+    second: Iron_6
+  - first:
+      213: -8256109307838215034
+    second: Iron_7
+  - first:
+      213: 7572738160013654804
+    second: Iron_8
+  - first:
+      213: -611577046666719600
+    second: Iron_9
+  - first:
+      213: -9026319046619836658
+    second: Iron_10
+  - first:
+      213: 8680728568593861471
+    second: Iron_11
+  - first:
+      213: 1447508089123599
+    second: Iron_12
+  - first:
+      213: -8635345190265338075
+    second: Iron_13
+  - first:
+      213: 3016999431019420238
+    second: Iron_14
+  - first:
+      213: -1295339382038251148
+    second: Iron_15
+  - first:
+      213: 1309098362435215415
+    second: Iron_16
+  - first:
+      213: -6250371928725265869
+    second: Iron_17
+  - first:
+      213: -2955086907982991422
+    second: Iron_18
+  - first:
+      213: 385961918725866390
+    second: Iron_19
+  - first:
+      213: 7891576860513969385
+    second: Iron_20
+  - first:
+      213: 4730001282272801839
+    second: Iron_21
+  - first:
+      213: 3215327657697787898
+    second: Iron_22
+  - first:
+      213: -7424795559972479899
+    second: Iron_23
+  - first:
+      213: 1760453928093243924
+    second: Iron_24
+  - first:
+      213: 4171326369747550022
+    second: Iron_25
+  - first:
+      213: 6227918433508088385
+    second: Iron_26
+  - first:
+      213: 7994824581161972137
+    second: Iron_27
+  - first:
+      213: 8578266041741080166
+    second: Iron_28
+  - first:
+      213: -771999915372838182
+    second: Iron_29
+  - first:
+      213: 2984861768846435620
+    second: Iron_30
+  - first:
+      213: 4829473784321485439
+    second: Iron_31
+  - first:
+      213: 7793128157446444623
+    second: Iron_32
+  - first:
+      213: 5956161522977374266
+    second: Iron_33
+  - first:
+      213: -7658885843207520587
+    second: Iron_34
+  - first:
+      213: 5952283252888966206
+    second: Iron_35
+  - first:
+      213: -5199948692825368622
+    second: Iron_36
+  - first:
+      213: -1520035271200100177
+    second: Iron_37
+  - first:
+      213: -4555762186293900534
+    second: Iron_38
+  - first:
+      213: 4470317856374744477
+    second: Iron_39
+  - first:
+      213: -3585357823720562920
+    second: Iron_40
+  - first:
+      213: -5931329884323564295
+    second: Iron_41
+  - first:
+      213: -2264799629916552827
+    second: Iron_42
+  - first:
+      213: -3004464522000405436
+    second: Iron_43
+  - first:
+      213: 7056709680000971625
+    second: Iron_44
+  - first:
+      213: 4923166015588853640
+    second: Iron_45
+  - first:
+      213: 5644810813078964865
+    second: Iron_46
+  - first:
+      213: -119980462901439894
+    second: Iron_47
+  - first:
+      213: -8436270290163284341
+    second: Iron_48
+  - first:
+      213: 6006492209981566138
+    second: Iron_49
+  - first:
+      213: -8532341968311937207
+    second: Iron_50
+  - first:
+      213: 1905692674635103218
+    second: Iron_51
+  - first:
+      213: 2427944739107941214
+    second: Iron_52
+  - first:
+      213: -3864884556424978360
+    second: Iron_53
+  - first:
+      213: 8730852222096693024
+    second: Iron_54
+  - first:
+      213: -2473801932260762833
+    second: Iron_55
+  - first:
+      213: 112711077656408794
+    second: Iron_56
+  - first:
+      213: -7268742562381078126
+    second: Iron_57
+  - first:
+      213: -4543652172080115419
+    second: Iron_58
+  - first:
+      213: -1184336600659559868
+    second: Iron_59
+  - first:
+      213: -3549563688422684788
+    second: Iron_60
+  - first:
+      213: -6508313669175262213
+    second: Iron_61
+  - first:
+      213: -2540403502494175900
+    second: Iron_62
+  - first:
+      213: -4204976992425612670
+    second: Iron_63
+  - first:
+      213: -5496508018124618642
+    second: Iron_64
+  - first:
+      213: 7363228141334356427
+    second: Iron_65
+  - first:
+      213: -7820664611337305931
+    second: Iron_66
+  - first:
+      213: -5502188752483774430
+    second: Iron_67
+  - first:
+      213: -463558712596330328
+    second: Iron_68
+  - first:
+      213: 7192225320778368341
+    second: Iron_69
+  - first:
+      213: 8100462655470628778
+    second: Iron_70
+  - first:
+      213: -1357524223356369936
+    second: Iron_71
+  - first:
+      213: -7437178856960414191
+    second: Iron_72
+  - first:
+      213: 7823135425632261500
+    second: Iron_73
+  - first:
+      213: -532856373493183172
+    second: Iron_74
+  - first:
+      213: -8305078793846687034
+    second: Iron_75
+  - first:
+      213: -1383383106502884085
+    second: Iron_76
+  - first:
+      213: 8592077437865227577
+    second: Iron_77
+  - first:
+      213: 3988783260697501242
+    second: Iron_78
+  - first:
+      213: 3657102370098956661
+    second: Iron_79
+  - first:
+      213: -1589575117503143932
+    second: Iron_80
+  - first:
+      213: 9162473611880851777
+    second: Iron_81
+  - first:
+      213: -3743437339456002479
+    second: Iron_82
+  - first:
+      213: -5441818037216428391
+    second: Iron_83
+  - first:
+      213: 2422498318115416551
+    second: Iron_84
+  - first:
+      213: -5341544828485134462
+    second: Iron_85
+  - first:
+      213: -7944152361276765092
+    second: Iron_86
+  - first:
+      213: -8954534959805587959
+    second: Iron_87
+  - first:
+      213: -4989949704362225102
+    second: Iron_88
+  - first:
+      213: 2162723543398485249
+    second: Iron_89
+  - first:
+      213: 4165010713669238940
+    second: Iron_90
+  - first:
+      213: -6418978340935055190
+    second: Iron_91
+  - first:
+      213: -6580004368508224619
+    second: Iron_92
+  - first:
+      213: -413506737620834844
+    second: Iron_93
+  - first:
+      213: -8955310938343445483
+    second: Iron_94
+  - first:
+      213: -6918161361413021720
+    second: Iron_95
+  - first:
+      213: -970854847862902815
+    second: Iron_96
+  - first:
+      213: -6513360067079967182
+    second: Iron_97
+  - first:
+      213: 7870576487009435740
+    second: Iron_98
+  - first:
+      213: 4950139460739563183
+    second: Iron_99
+  - first:
+      213: -7393102776971630459
+    second: Iron_100
+  - first:
+      213: -5737817208758447158
+    second: Iron_101
+  - first:
+      213: 6761586213801227994
+    second: Iron_102
+  - first:
+      213: 3738871867922050981
+    second: Iron_103
+  - first:
+      213: 2474928776045462399
+    second: Iron_104
+  - first:
+      213: 6400282474406058386
+    second: Iron_105
+  - first:
+      213: 7521738343520870647
+    second: Iron_106
+  - first:
+      213: 5634610794294751823
+    second: Iron_107
+  - first:
+      213: -1433876076092842577
+    second: Iron_108
+  - first:
+      213: 4855701040096573901
+    second: Iron_109
+  - first:
+      213: -741516996832746728
+    second: Iron_110
+  - first:
+      213: 4304448933105167895
+    second: Iron_111
+  - first:
+      213: 3373973835627986628
+    second: Iron_112
+  - first:
+      213: -5581185951087523138
+    second: Iron_113
+  - first:
+      213: -6999686348766989036
+    second: Iron_114
+  - first:
+      213: -4844701354856617961
+    second: Iron_115
+  - first:
+      213: -198937525846719008
+    second: Iron_116
+  - first:
+      213: -1366042163949074349
+    second: Iron_117
+  - first:
+      213: -6366011115899539188
+    second: Iron_118
+  - first:
+      213: 8980044976885545087
+    second: Iron_119
+  - first:
+      213: 4486066294728370665
+    second: Iron_120
+  - first:
+      213: 2380129380355051384
+    second: Iron_121
+  - first:
+      213: -6244509090428378923
+    second: Iron_122
+  - first:
+      213: -4607206287678412389
+    second: Iron_123
+  - first:
+      213: -923654233665594197
+    second: Iron_124
+  - first:
+      213: -3225006118202857142
+    second: Iron_125
+  - first:
+      213: 2653982211645404136
+    second: Iron_126
+  - first:
+      213: 810682943947957939
+    second: Iron_127
+  - first:
+      213: -1425609623639196214
+    second: Iron_128
+  - first:
+      213: -4522888768188399178
+    second: Iron_129
+  - first:
+      213: 6322746940196155137
+    second: Iron_130
+  - first:
+      213: 6372601283698693611
+    second: Iron_131
+  - first:
+      213: -4704236407839834275
+    second: Iron_132
+  - first:
+      213: -484168905853343265
+    second: Iron_133
+  - first:
+      213: 8715499636300236682
+    second: Iron_134
+  - first:
+      213: 1266402912470755145
+    second: Iron_135
+  - first:
+      213: 2893121514966282115
+    second: Iron_136
+  - first:
+      213: 8527971364936567826
+    second: Iron_137
+  - first:
+      213: 1051776186050997679
+    second: Iron_138
+  - first:
+      213: 8552451011396366188
+    second: Iron_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 2048
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iron_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1947
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6060a4c0252d640800000000000000
+      internalID: 5103231540499187363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_1
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 2043
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2c930eae579d1c0800000000000000
+      internalID: -4478418702798568726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_2
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 2033
+        width: 73
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a8da37f12182300800000000000000
+      internalID: 227451707476249240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_3
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 2039
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdadcd861cc97a6c0800000000000000
+      internalID: -4132161778587215141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_4
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 2038
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a793ddacf263000800000000000000
+      internalID: 15252197083806277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_5
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 2040
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fda9813c5a4b320800000000000000
+      internalID: 2572863544485404513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_6
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 2040
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59531fd26f53f4f60800000000000000
+      internalID: 8020688792819152277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_7
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 2041
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cc187c3586c6d80800000000000000
+      internalID: -8256109307838215034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_8
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 2042
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bb8a40c35c71960800000000000000
+      internalID: 7572738160013654804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_9
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 2030
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ec5a49aed3387f0800000000000000
+      internalID: -611577046666719600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_10
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 2016
+        width: 120
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fc1ec86a21cb280800000000000000
+      internalID: -9026319046619836658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_11
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 2027
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b4f9204a4287870800000000000000
+      internalID: 8680728568593861471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_12
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 2029
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03367d3084250000800000000000000
+      internalID: 1447508089123599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_13
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 2033
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5274b5d2d47192880800000000000000
+      internalID: -8635345190265338075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_14
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 2025
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ad77d6ff88ed920800000000000000
+      internalID: 3016999431019420238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_15
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 2022
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479390ee1b7060ee0800000000000000
+      internalID: -1295339382038251148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_16
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 2033
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7302ff4560ada2210800000000000000
+      internalID: 1309098362435215415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_17
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 2024
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332e142c8d73249a0800000000000000
+      internalID: -6250371928725265869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_18
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 2022
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf24492d1c6df6d0800000000000000
+      internalID: -2955086907982991422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_19
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 2018
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693cb76f1563b5500800000000000000
+      internalID: 385961918725866390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_20
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 2018
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4a0a0e753848d60800000000000000
+      internalID: 7891576860513969385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_21
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 2021
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2433090b1754a140800000000000000
+      internalID: 4730001282272801839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_22
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 2008
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affb09918732f9c20800000000000000
+      internalID: 3215327657697787898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_23
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 2024
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c51f5c6c3d5f890800000000000000
+      internalID: -7424795559972479899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_24
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 2023
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a507335836e6810800000000000000
+      internalID: 1760453928093243924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_25
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 2014
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fb50f8b3783e930800000000000000
+      internalID: 4171326369747550022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_26
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 2021
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a5b5f71d20e6650800000000000000
+      internalID: 6227918433508088385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_27
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 2019
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a178b1299253fe60800000000000000
+      internalID: 7994824581161972137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_28
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 2021
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666f5cee38f1c0770800000000000000
+      internalID: 8578266041741080166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_29
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 2022
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2029dca2e4945f0800000000000000
+      internalID: -771999915372838182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_30
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1997
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4256cbbd6fb5c6920800000000000000
+      internalID: 2984861768846435620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_31
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 2010
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a2b86b1dcb50340800000000000000
+      internalID: 4829473784321485439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_32
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 2009
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4690b9f4c0c62c60800000000000000
+      internalID: 7793128157446444623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_33
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1998
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a308ae9195988a250800000000000000
+      internalID: 5956161522977374266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_34
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 1995
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bef85477eb26b590800000000000000
+      internalID: -7658885843207520587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_35
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1998
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3414faf412ca9250800000000000000
+      internalID: 5952283252888966206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_36
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 2001
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d713e1e63216d7b0800000000000000
+      internalID: -5199948692825368622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_37
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1984
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0bd0e69ffb7eae0800000000000000
+      internalID: -1520035271200100177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_38
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 1981
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b8bc4dd6ea6c0c0800000000000000
+      internalID: -4555762186293900534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_39
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 1987
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d956d46d762c90e30800000000000000
+      internalID: 4470317856374744477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_40
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 1989
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fd77c2e004e3ec0800000000000000
+      internalID: -3585357823720562920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_41
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 1977
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f43c3f45eeafada0800000000000000
+      internalID: -5931329884323564295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_42
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 1983
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581436b6cb0d190e0800000000000000
+      internalID: -2264799629916552827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_43
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 1989
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ce6e18f6ffd46d0800000000000000
+      internalID: -3004464522000405436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_44
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1984
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963b48fd0187ee160800000000000000
+      internalID: 7056709680000971625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_45
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 1978
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887e2793869925440800000000000000
+      internalID: 4923166015588853640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_46
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 1977
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a0bd9e685665e40800000000000000
+      internalID: 5644810813078964865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_47
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 1972
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62d5c8976eb55ef0800000000000000
+      internalID: -119980462901439894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_48
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1977
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86c2ad4ed85cea80800000000000000
+      internalID: -8436270290163284341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_49
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 1975
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc2a1a57d85b5350800000000000000
+      internalID: 6006492209981566138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_50
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 1967
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9471c94af28079980800000000000000
+      internalID: -8532341968311937207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_51
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1957
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb70ba0461627a10800000000000000
+      internalID: 1905692674635103218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_52
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 1953
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5baecc50eac1b120800000000000000
+      internalID: 2427944739107941214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_53
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1951
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840656419fb2d5ac0800000000000000
+      internalID: -3864884556424978360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_54
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1953
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027d08486d73a2970800000000000000
+      internalID: 8730852222096693024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_55
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 1952
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b1ce6df3a4badd0800000000000000
+      internalID: -2473801932260762833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_56
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 1954
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad236f1c02e609100800000000000000
+      internalID: 112711077656408794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_57
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 1954
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2916385a62d302b90800000000000000
+      internalID: -7268742562381078126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_58
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 1946
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5219b3c3c64b1f0c0800000000000000
+      internalID: -4543652172080115419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_59
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 1945
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a7137f224609fe0800000000000000
+      internalID: -1184336600659559868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_60
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1943
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87c0fbb1aa6dbec0800000000000000
+      internalID: -3549563688422684788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_61
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 1919
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf34dfd4333dda5a0800000000000000
+      internalID: -6508313669175262213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_62
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1937
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d2daf597caebcd0800000000000000
+      internalID: -2540403502494175900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_63
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1932
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ae7cd44bbe4a5c0800000000000000
+      internalID: -4204976992425612670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_64
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 1932
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64889a441b78b3b0800000000000000
+      internalID: -5496508018124618642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_65
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1923
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1e4648bf07f2660800000000000000
+      internalID: 7363228141334356427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_66
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1922
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b085cdb8fa677390800000000000000
+      internalID: -7820664611337305931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_67
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1919
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2201e014b7c44a3b0800000000000000
+      internalID: -5502188752483774430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_68
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 1919
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a888239ecb1199f0800000000000000
+      internalID: -463558712596330328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1895
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555809db2daefc360800000000000000
+      internalID: 7192225320778368341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_70
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1911
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafe4a7fddf9a6070800000000000000
+      internalID: 8100462655470628778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_71
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1909
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f30bdc49ea192de0800000000000000
+      internalID: -1357524223356369936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_72
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1893
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e24d3cb35d9c890800000000000000
+      internalID: -7437178856960414191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_73
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1910
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75d59a883c519c60800000000000000
+      internalID: 7823135425632261500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_74
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1910
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3dc2a593f9ea98f0800000000000000
+      internalID: -532856373493183172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_75
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1910
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca7325d6de6ebc80800000000000000
+      internalID: -8305078793846687034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_76
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1912
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b058e94e46c3dcce0800000000000000
+      internalID: -1383383106502884085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_77
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1901
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935fa9e28e03d3770800000000000000
+      internalID: 8592077437865227577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_78
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1899
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e16ebfd310b5730800000000000000
+      internalID: 3988783260697501242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_79
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1899
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579ccfcba33a0c230800000000000000
+      internalID: 3657102370098956661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_80
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1900
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400ec614ad1b0f9e0800000000000000
+      internalID: -1589575117503143932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_81
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 1905
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1496c048435a72f70800000000000000
+      internalID: 9162473611880851777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_82
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1893
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156aac6c293ac0cc0800000000000000
+      internalID: -3743437339456002479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_83
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1894
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99eb66fb357ca74b0800000000000000
+      internalID: -5441818037216428391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_84
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 1898
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e92048a2617e9120800000000000000
+      internalID: 2422498318115416551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_85
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1897
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287915a77450fd5b0800000000000000
+      internalID: -5341544828485134462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_86
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1887
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c84807483b0c190800000000000000
+      internalID: -7944152361276765092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_87
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1888
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e98ffa5e91bb380800000000000000
+      internalID: -8954534959805587959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_88
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 1890
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2329c688e2320cab0800000000000000
+      internalID: -4989949704362225102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_89
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1875
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d04a7aa99830e10800000000000000
+      internalID: 2162723543398485249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_90
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1880
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9083f94d271dc930800000000000000
+      internalID: 4165010713669238940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_91
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1875
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8c3a745353be6a0800000000000000
+      internalID: -6418978340935055190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_92
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1864
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b7c82a3e02fa4a0800000000000000
+      internalID: -6580004368508224619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_93
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1863
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e521ef10dde24af0800000000000000
+      internalID: -413506737620834844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_94
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1829
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c6eda162858b380800000000000000
+      internalID: -8955310938343445483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_95
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1850
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efd42255e0cdff90800000000000000
+      internalID: -6918161361413021720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_96
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1854
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef6aa0e8a4d682f0800000000000000
+      internalID: -970854847862902815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_97
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1851
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23eeb7b3785eb95a0800000000000000
+      internalID: -6513360067079967182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_98
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1844
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c504db56d97e93d60800000000000000
+      internalID: 7870576487009435740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_99
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1838
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae7602dc9d62b440800000000000000
+      internalID: 4950139460739563183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_100
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1831
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588e6a6d13c666990800000000000000
+      internalID: -7393102776971630459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_101
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1830
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac354dd16ad2f50b0800000000000000
+      internalID: -5737817208758447158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_102
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1831
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6fcc746daf5dd50800000000000000
+      internalID: 6761586213801227994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_103
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1801
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afe13c872423e330800000000000000
+      internalID: 3738871867922050981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_104
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1805
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73059ceb96b85220800000000000000
+      internalID: 2474928776045462399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_105
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1812
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2999125100f52d850800000000000000
+      internalID: 6400282474406058386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_106
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1792
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f02ffaeb25926860800000000000000
+      internalID: 7521738343520870647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_107
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1801
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f423589f9a8223e40800000000000000
+      internalID: 5634610794294751823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_108
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1797
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad1e884e49d91ce0800000000000000
+      internalID: -1433876076092842577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_109
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1793
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9737e8e5ae26340800000000000000
+      internalID: 4855701040096573901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_110
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1768
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813aed8583a95b5f0800000000000000
+      internalID: -741516996832746728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_111
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1747
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71eea8baf797cbb30800000000000000
+      internalID: 4304448933105167895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_112
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 1743
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce7112d353c2de20800000000000000
+      internalID: 3373973835627986628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_113
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1738
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba0708a2f4ab82b0800000000000000
+      internalID: -5581185951087523138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_114
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1715
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415b79a0a5e1cde90800000000000000
+      internalID: -6999686348766989036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_115
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1697
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718eaec39c924ccb0800000000000000
+      internalID: -4844701354856617961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_116
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1703
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5496fcf5b3d3df0800000000000000
+      internalID: -198937525846719008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_117
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1682
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3580c95b3e7da0de0800000000000000
+      internalID: -1366042163949074349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_118
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1569
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01be906e9267a7a0800000000000000
+      internalID: -6366011115899539188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_119
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1556
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f783b4204578f9c70800000000000000
+      internalID: 8980044976885545087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_120
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1557
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e92320e685b14e30800000000000000
+      internalID: 4486066294728370665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_121
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1554
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f888b9f0be70120800000000000000
+      internalID: 2380129380355051384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_122
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1559
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0a15c211c0759a0800000000000000
+      internalID: -6244509090428378923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_123
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1549
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b996bf79a4aef00c0800000000000000
+      internalID: -4607206287678412389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_124
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1537
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac93134e558e23f0800000000000000
+      internalID: -923654233665594197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_125
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1543
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49ae06b50a7e33d0800000000000000
+      internalID: -3225006118202857142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_126
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1539
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3745592c6d4d420800000000000000
+      internalID: 2653982211645404136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_127
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1548
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b66c73a7df104b00800000000000000
+      internalID: 810682943947957939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_128
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1538
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd7b9ab997373ce0800000000000000
+      internalID: -1425609623639196214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_129
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1519
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1c68de0a87b31c0800000000000000
+      internalID: -4522888768188399178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_130
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1518
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f641fb7d8eeb750800000000000000
+      internalID: 6322746940196155137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_131
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1525
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be51f02aa17007850800000000000000
+      internalID: 6372601283698693611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_132
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1488
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f3f3349e137beb0800000000000000
+      internalID: -4704236407839834275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_133
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1496
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9625302f2e749f0800000000000000
+      internalID: -484168905853343265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_134
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1484
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87c8b51ebca3f870800000000000000
+      internalID: 8715499636300236682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_135
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1468
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947e65c3dba239110800000000000000
+      internalID: 1266402912470755145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_136
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1459
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fea9f70be662820800000000000000
+      internalID: 2893121514966282115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_137
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1282
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c4fb5f5c0795670800000000000000
+      internalID: 8527971364936567826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_138
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 574
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fade8c06ed8a89e00800000000000000
+      internalID: 1051776186050997679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_139
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 48
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fe53dc1e860b670800000000000000
+      internalID: 8552451011396366188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iron_0: 5103231540499187363
+      Iron_1: -4478418702798568726
+      Iron_10: -9026319046619836658
+      Iron_100: -7393102776971630459
+      Iron_101: -5737817208758447158
+      Iron_102: 6761586213801227994
+      Iron_103: 3738871867922050981
+      Iron_104: 2474928776045462399
+      Iron_105: 6400282474406058386
+      Iron_106: 7521738343520870647
+      Iron_107: 5634610794294751823
+      Iron_108: -1433876076092842577
+      Iron_109: 4855701040096573901
+      Iron_11: 8680728568593861471
+      Iron_110: -741516996832746728
+      Iron_111: 4304448933105167895
+      Iron_112: 3373973835627986628
+      Iron_113: -5581185951087523138
+      Iron_114: -6999686348766989036
+      Iron_115: -4844701354856617961
+      Iron_116: -198937525846719008
+      Iron_117: -1366042163949074349
+      Iron_118: -6366011115899539188
+      Iron_119: 8980044976885545087
+      Iron_12: 1447508089123599
+      Iron_120: 4486066294728370665
+      Iron_121: 2380129380355051384
+      Iron_122: -6244509090428378923
+      Iron_123: -4607206287678412389
+      Iron_124: -923654233665594197
+      Iron_125: -3225006118202857142
+      Iron_126: 2653982211645404136
+      Iron_127: 810682943947957939
+      Iron_128: -1425609623639196214
+      Iron_129: -4522888768188399178
+      Iron_13: -8635345190265338075
+      Iron_130: 6322746940196155137
+      Iron_131: 6372601283698693611
+      Iron_132: -4704236407839834275
+      Iron_133: -484168905853343265
+      Iron_134: 8715499636300236682
+      Iron_135: 1266402912470755145
+      Iron_136: 2893121514966282115
+      Iron_137: 8527971364936567826
+      Iron_138: 1051776186050997679
+      Iron_139: 8552451011396366188
+      Iron_14: 3016999431019420238
+      Iron_15: -1295339382038251148
+      Iron_16: 1309098362435215415
+      Iron_17: -6250371928725265869
+      Iron_18: -2955086907982991422
+      Iron_19: 385961918725866390
+      Iron_2: 227451707476249240
+      Iron_20: 7891576860513969385
+      Iron_21: 4730001282272801839
+      Iron_22: 3215327657697787898
+      Iron_23: -7424795559972479899
+      Iron_24: 1760453928093243924
+      Iron_25: 4171326369747550022
+      Iron_26: 6227918433508088385
+      Iron_27: 7994824581161972137
+      Iron_28: 8578266041741080166
+      Iron_29: -771999915372838182
+      Iron_3: -4132161778587215141
+      Iron_30: 2984861768846435620
+      Iron_31: 4829473784321485439
+      Iron_32: 7793128157446444623
+      Iron_33: 5956161522977374266
+      Iron_34: -7658885843207520587
+      Iron_35: 5952283252888966206
+      Iron_36: -5199948692825368622
+      Iron_37: -1520035271200100177
+      Iron_38: -4555762186293900534
+      Iron_39: 4470317856374744477
+      Iron_4: 15252197083806277
+      Iron_40: -3585357823720562920
+      Iron_41: -5931329884323564295
+      Iron_42: -2264799629916552827
+      Iron_43: -3004464522000405436
+      Iron_44: 7056709680000971625
+      Iron_45: 4923166015588853640
+      Iron_46: 5644810813078964865
+      Iron_47: -119980462901439894
+      Iron_48: -8436270290163284341
+      Iron_49: 6006492209981566138
+      Iron_5: 2572863544485404513
+      Iron_50: -8532341968311937207
+      Iron_51: 1905692674635103218
+      Iron_52: 2427944739107941214
+      Iron_53: -3864884556424978360
+      Iron_54: 8730852222096693024
+      Iron_55: -2473801932260762833
+      Iron_56: 112711077656408794
+      Iron_57: -7268742562381078126
+      Iron_58: -4543652172080115419
+      Iron_59: -1184336600659559868
+      Iron_6: 8020688792819152277
+      Iron_60: -3549563688422684788
+      Iron_61: -6508313669175262213
+      Iron_62: -2540403502494175900
+      Iron_63: -4204976992425612670
+      Iron_64: -5496508018124618642
+      Iron_65: 7363228141334356427
+      Iron_66: -7820664611337305931
+      Iron_67: -5502188752483774430
+      Iron_68: -463558712596330328
+      Iron_69: 7192225320778368341
+      Iron_7: -8256109307838215034
+      Iron_70: 8100462655470628778
+      Iron_71: -1357524223356369936
+      Iron_72: -7437178856960414191
+      Iron_73: 7823135425632261500
+      Iron_74: -532856373493183172
+      Iron_75: -8305078793846687034
+      Iron_76: -1383383106502884085
+      Iron_77: 8592077437865227577
+      Iron_78: 3988783260697501242
+      Iron_79: 3657102370098956661
+      Iron_8: 7572738160013654804
+      Iron_80: -1589575117503143932
+      Iron_81: 9162473611880851777
+      Iron_82: -3743437339456002479
+      Iron_83: -5441818037216428391
+      Iron_84: 2422498318115416551
+      Iron_85: -5341544828485134462
+      Iron_86: -7944152361276765092
+      Iron_87: -8954534959805587959
+      Iron_88: -4989949704362225102
+      Iron_89: 2162723543398485249
+      Iron_9: -611577046666719600
+      Iron_90: 4165010713669238940
+      Iron_91: -6418978340935055190
+      Iron_92: -6580004368508224619
+      Iron_93: -413506737620834844
+      Iron_94: -8955310938343445483
+      Iron_95: -6918161361413021720
+      Iron_96: -970854847862902815
+      Iron_97: -6513360067079967182
+      Iron_98: 7870576487009435740
+      Iron_99: 4950139460739563183
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
