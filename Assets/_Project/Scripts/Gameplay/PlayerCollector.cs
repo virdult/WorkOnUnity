@@ -2,6 +2,7 @@ using System;
 using Project.Core;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.EventSystems;
 
 namespace Project.Gameplay
 {
@@ -16,8 +17,8 @@ namespace Project.Gameplay
         private float _dragOffsetX;
         private bool _isDragging;
 
-        public event Action<ResourceType, int> OnItemCollected;
-        public event Action OnObstacleHit;
+        public event Action<ResourceType, int, Vector3> OnItemCollected;
+        public event Action<Vector3> OnObstacleHit;
 
         private void Awake()
         {
@@ -49,7 +50,7 @@ namespace Project.Gameplay
             Pointer pointer = Pointer.current;
             if (pointer != null)
             {
-                if (pointer.press.wasPressedThisFrame)
+                if (pointer.press.wasPressedThisFrame && !IsPointerOverUi(pointer))
                 {
                     float pointerWorldX = ScreenToWorldX(pointer.position.ReadValue());
                     _dragOffsetX = transform.position.x - pointerWorldX;
@@ -81,22 +82,36 @@ namespace Project.Gameplay
             return _mainCamera.ScreenToWorldPoint(new Vector3(screenPosition.x, screenPosition.y, zDepth)).x;
         }
 
+        private static bool IsPointerOverUi(Pointer pointer)
+        {
+            if (EventSystem.current == null) return false;
+
+            if (pointer is Touchscreen touchscreen)
+            {
+                return EventSystem.current.IsPointerOverGameObject(touchscreen.primaryTouch.touchId.ReadValue());
+            }
+
+            return EventSystem.current.IsPointerOverGameObject();
+        }
+
         private void OnTriggerEnter2D(Collider2D other)
         {
             if (!enabled) return;
             if (!other.TryGetComponent(out FallingItem falling)) return;
+
+            Vector3 impactPos = other.transform.position;
 
             if (other.TryGetComponent(out Collectible collectible))
             {
                 ResourceType type = collectible.Type;
                 int amount = collectible.Amount;
                 falling.ReturnToPool();
-                OnItemCollected?.Invoke(type, amount);
+                OnItemCollected?.Invoke(type, amount, impactPos);
             }
             else if (other.TryGetComponent(out Obstacle _))
             {
                 falling.ReturnToPool();
-                OnObstacleHit?.Invoke();
+                OnObstacleHit?.Invoke(impactPos);
             }
         }
     }

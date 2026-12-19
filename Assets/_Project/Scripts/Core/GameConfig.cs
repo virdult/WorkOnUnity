@@ -15,6 +15,7 @@ namespace Project.Core
         public ResourceDropConfig[] resources;
         public ObstacleConfig obstacle;
         public UiConfig ui;
+        public JuiceConfig juice;
     }
 
     [Serializable]
@@ -79,5 +80,17 @@ namespace Project.Core
         public string bankDisplayFormat;
         public string leaveButtonText;
         public string extractingButtonText;
+    }
+
+    [Serializable]
+    public struct JuiceConfig
+    {
+        public float hitShakeDuration;
+        public float hitShakeMagnitude;
+        public int collectBurstCount;
+        public int hitBurstCount;
+        public string hitBurstColorHex;
+        public float restartLockoutSeconds;
+        public float sfxVolume;
     }
 }

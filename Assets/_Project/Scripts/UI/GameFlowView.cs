@@ -14,6 +14,7 @@ namespace Project.UI
         public string BankDisplayFormat;
         public string LeaveButtonText;
         public string ExtractingButtonText;
+        public float RestartLockoutSeconds;
     }
 
     public sealed class GameFlowView : MonoBehaviour
@@ -30,6 +31,7 @@ namespace Project.UI
         [SerializeField] private TMP_Text finalScoreText;
 
         private GameFlowLabels _labels;
+        private float _restartLockoutTimer;
 
         public event Action OnPlayClicked;
         public event Action OnLeaveClicked;
@@ -54,8 +56,22 @@ namespace Project.UI
             restartButton.onClick.RemoveListener(HandleRestartClicked);
         }
 
+        private void Update()
+        {
+            if (_restartLockoutTimer <= 0f) return;
+
+            _restartLockoutTimer -= Time.unscaledDeltaTime;
+            if (_restartLockoutTimer <= 0f)
+            {
+                restartButton.interactable = true;
+            }
+        }
+
         public void ShowMainMenu()
         {
+            _restartLockoutTimer = 0f;
+            restartButton.interactable = true;
+
             mainMenuPanel.SetActive(true);
             hudPanel.SetActive(false);
             gameOverPanel.SetActive(false);
@@ -63,6 +79,9 @@ namespace Project.UI
 
         public void ShowPlaying()
         {
+            _restartLockoutTimer = 0f;
+            restartButton.interactable = true;
+
             mainMenuPanel.SetActive(false);
             hudPanel.SetActive(true);
             gameOverPanel.SetActive(false);
@@ -90,6 +109,7 @@ namespace Project.UI
 
             gameOverTitleText.text = _labels.GameOverTitle;
             finalScoreText.text = string.Format(_labels.LostSummaryFormat, lostItemCount);
+            BeginRestartLockout();
         }
 
         public void ShowExtracted(
@@ -104,10 +124,22 @@ namespace Project.UI
             string bankedLine = string.Format(_labels.BankedSummaryFormat, runWood, runStone, runFood, runIron);
             string totalLine = string.Format(_labels.BankDisplayFormat, bankWood, bankStone, bankFood, bankIron);
             finalScoreText.text = $"{bankedLine}\n{totalLine}";
+            BeginRestartLockout();
+        }
+
+        private void BeginRestartLockout()
+        {
+            _restartLockoutTimer = _labels.RestartLockoutSeconds;
+            restartButton.interactable = _restartLockoutTimer <= 0f;
         }
 
         private void HandlePlayClicked() => OnPlayClicked?.Invoke();
         private void HandleLeaveClicked() => OnLeaveClicked?.Invoke();
-        private void HandleRestartClicked() => OnRestartClicked?.Invoke();
+
+        private void HandleRestartClicked()
+        {
+            if (_restartLockoutTimer > 0f) return;
+            OnRestartClicked?.Invoke();
+        }
     }
 }

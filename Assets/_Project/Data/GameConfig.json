@@ -61,6 +61,15 @@
     "scale": 0.55,
     "despawnY": -6.0
   },
+  "juice": {
+    "hitShakeDuration": 0.16,
+    "hitShakeMagnitude": 0.18,
+    "collectBurstCount": 8,
+    "hitBurstCount": 14,
+    "hitBurstColorHex": "#E74C3C",
+    "restartLockoutSeconds": 0.4,
+    "sfxVolume": 0.8
+  },
   "ui": {
     "woodFormat": "{0}",
     "stoneFormat": "{0}",

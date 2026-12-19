@@ -24,6 +24,9 @@ namespace Project.Core
         [SerializeField] private ResourceVisualSet resourceVisualSet;
         [SerializeField] private ItemSpawner resourceSpawner;
         [SerializeField] private ItemSpawner obstacleSpawner;
+        [SerializeField] private CameraShake cameraShake;
+        [SerializeField] private ParticleBurstPool burstPool;
+        [SerializeField] private SfxPlayer sfxPlayer;
         [SerializeField] private CounterView woodView;
         [SerializeField] private CounterView stoneView;
         [SerializeField] private CounterView foodView;
@@ -40,6 +43,7 @@ namespace Project.Core
         private int _lastActiveDropIndex = -1;
         private float _currentSpeedMultiplier = 1f;
         private float _elapsedRunTime;
+        private Color _hitBurstColor = Color.red;
         private GameState _state;
 
         private Func<float> _getSpeedMultiplier;
@@ -52,6 +56,11 @@ namespace Project.Core
         {
             Application.targetFrameRate = 60;
             _config = JsonUtility.FromJson<GameConfig>(configJson.text);
+            if (!ColorUtility.TryParseHtmlString(_config.juice.hitBurstColorHex, out _hitBurstColor))
+            {
+                _hitBurstColor = Color.red;
+            }
+
             _runInventory = new RunInventoryModel();
             _bankStore = new BankSaveStore();
             _bankModel = new ResourceBankModel();
@@ -67,7 +76,7 @@ namespace Project.Core
 
         private void OnEnable()
         {
-            playerCollector.OnItemCollected += _runInventory.Add;
+            playerCollector.OnItemCollected += HandleItemCollected;
             _runInventory.OnResourceChanged += HandleResourceChanged;
             _runInventory.OnTotalChanged += HandleTotalChanged;
 
@@ -92,6 +101,8 @@ namespace Project.Core
                 _config.playerVisual.cartThresholds
             );
 
+            if (sfxPlayer != null) sfxPlayer.Configure(_config.juice.sfxVolume);
+
             woodView.Configure(_config.ui.woodFormat);
             stoneView.Configure(_config.ui.stoneFormat);
             foodView.Configure(_config.ui.foodFormat);
@@ -105,7 +116,8 @@ namespace Project.Core
                 BankedSummaryFormat = _config.ui.bankedSummaryFormat,
                 BankDisplayFormat = _config.ui.bankDisplayFormat,
                 LeaveButtonText = _config.ui.leaveButtonText,
-                ExtractingButtonText = _config.ui.extractingButtonText
+                ExtractingButtonText = _config.ui.extractingButtonText,
+                RestartLockoutSeconds = _config.juice.restartLockoutSeconds
             });
 
             Debug.Log($"Bank save path: {_bankStore.SavePath}");
@@ -118,7 +130,7 @@ namespace Project.Core
 
         private void OnDisable()
         {
-            playerCollector.OnItemCollected -= _runInventory.Add;
+            playerCollector.OnItemCollected -= HandleItemCollected;
             _runInventory.OnResourceChanged -= HandleResourceChanged;
             _runInventory.OnTotalChanged -= HandleTotalChanged;
 
@@ -204,6 +216,8 @@ namespace Project.Core
                 return;
             }
 
+            if (sfxPlayer != null) sfxPlayer.PlayButtonClick();
+
             _state = GameState.Playing;
             _currentSpeedMultiplier = 1f;
             _elapsedRunTime = 0f;
@@ -239,6 +253,7 @@ namespace Project.Core
             if (_state != GameState.Playing) return;
 
             _state = GameState.Extracting;
+            if (sfxPlayer != null) sfxPlayer.PlayLeave();
             resourceSpawner.StopSpawning();
             obstacleSpawner.StopSpawning();
             gameFlowView.ShowExtracting();
@@ -266,6 +281,7 @@ namespace Project.Core
             }
 
             RefreshBankDisplay();
+            if (sfxPlayer != null) sfxPlayer.PlayExtractSuccess();
             gameFlowView.ShowExtracted(
                 runWood, runStone, runFood, runIron,
                 _bankModel.GetAmount(ResourceType.Wood),
@@ -324,6 +340,28 @@ namespace Project.Core
             return _resourceDrops[_lastActiveDropIndex];
         }
 
+        private void HandleItemCollected(ResourceType type, int amount, Vector3 worldPos)
+        {
+            if (!IsRunActive) return;
+
+            _runInventory.Add(type, amount);
+            if (burstPool != null) burstPool.Play(worldPos, GetResourceColor(type), _config.juice.collectBurstCount);
+            if (sfxPlayer != null) sfxPlayer.PlayPickup();
+        }
+
+        private Color GetResourceColor(ResourceType type)
+        {
+            for (int i = 0; i < _resourceDrops.Length; i++)
+            {
+                if (_resourceDrops[i].Type == type)
+                {
+                    return _resourceDrops[i].Color;
+                }
+            }
+
+            return Color.white;
+        }
+
         private void HandleResourceChanged(ResourceType type, int value)
         {
             switch (type)
@@ -346,9 +384,13 @@ namespace Project.Core
             cartCharacterView.SetCollectedCount(total);
         }
 
-        private void HandleObstacleHit()
+        private void HandleObstacleHit(Vector3 worldPos)
         {
             if (!IsRunActive) return;
+
+            if (burstPool != null) burstPool.Play(worldPos, _hitBurstColor, _config.juice.hitBurstCount);
+            if (cameraShake != null) cameraShake.Shake(_config.juice.hitShakeDuration, _config.juice.hitShakeMagnitude);
+            if (sfxPlayer != null) sfxPlayer.PlayHit();
             _healthModel.TakeDamage(_config.obstacle.damage);
         }
 
@@ -357,6 +399,7 @@ namespace Project.Core
             if (!IsRunActive) return;
 
             _state = GameState.GameOver;
+            if (sfxPlayer != null) sfxPlayer.PlayDeath();
             playerCollector.enabled = false;
             resourceSpawner.StopAndClear();
             obstacleSpawner.StopAndClear();
