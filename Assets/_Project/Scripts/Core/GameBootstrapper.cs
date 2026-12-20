@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Project.Gameplay;
 using Project.UI;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace Project.Core
 {
@@ -87,6 +88,7 @@ namespace Project.Core
             gameFlowView.OnPlayClicked += StartRun;
             gameFlowView.OnLeaveClicked += HandleLeaveClicked;
             gameFlowView.OnRestartClicked += StartRun;
+            gameFlowView.OnVillageClicked += HandleVillageClicked;
         }
 
         private void Start()
@@ -141,6 +143,7 @@ namespace Project.Core
             gameFlowView.OnPlayClicked -= StartRun;
             gameFlowView.OnLeaveClicked -= HandleLeaveClicked;
             gameFlowView.OnRestartClicked -= StartRun;
+            gameFlowView.OnVillageClicked -= HandleVillageClicked;
         }
 
         private void Update()
@@ -259,6 +262,18 @@ namespace Project.Core
             gameFlowView.ShowExtracting();
 
             CheckExtractionComplete();
+        }
+
+        private void HandleVillageClicked()
+        {
+            if (IsRunActive) return;
+            if (string.IsNullOrEmpty(_config.scenes.villageSceneName))
+            {
+                Debug.LogError("scenes.villageSceneName is empty in GameConfig.json.");
+                return;
+            }
+
+            SceneManager.LoadScene(_config.scenes.villageSceneName);
         }
 
         private void CheckExtractionComplete()

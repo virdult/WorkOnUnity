@@ -16,6 +16,8 @@ namespace Project.Core
         public ObstacleConfig obstacle;
         public UiConfig ui;
         public JuiceConfig juice;
+        public SceneConfig scenes;
+        public VillageConfig village;
     }
 
     [Serializable]
@@ -92,5 +94,32 @@ namespace Project.Core
         public string hitBurstColorHex;
         public float restartLockoutSeconds;
         public float sfxVolume;
+    }
+
+    [Serializable]
+    public struct SceneConfig
+    {
+        public string minigameSceneName;
+        public string villageSceneName;
+    }
+
+    [Serializable]
+    public struct VillageConfig
+    {
+        public int mapRadius;
+        public int mapSeed;
+        public float hexRadius;
+        public float cameraMinZoom;
+        public float cameraMaxZoom;
+        public float cameraDefaultZoom;
+        public float cameraPanThresholdPixels;
+        public string grassColorHex;
+        public string buildSlotColorHex;
+        public string townCenterColorHex;
+        public string forestColorHex;
+        public string stoneColorHex;
+        public string ironColorHex;
+        public string berryBushColorHex;
+        public string selectionColorHex;
     }
 }

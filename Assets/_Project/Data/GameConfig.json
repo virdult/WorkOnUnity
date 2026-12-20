@@ -70,6 +70,27 @@
     "restartLockoutSeconds": 0.4,
     "sfxVolume": 0.8
   },
+  "scenes": {
+    "minigameSceneName": "SampleScene",
+    "villageSceneName": "VillageScene"
+  },
+  "village": {
+    "mapRadius": 12,
+    "mapSeed": 2026,
+    "hexRadius": 0.65,
+    "cameraMinZoom": 3.0,
+    "cameraMaxZoom": 10.0,
+    "cameraDefaultZoom": 5.5,
+    "cameraPanThresholdPixels": 12.0,
+    "grassColorHex": "#76A85A",
+    "buildSlotColorHex": "#C29B6B",
+    "townCenterColorHex": "#A66E38",
+    "forestColorHex": "#2E7D32",
+    "stoneColorHex": "#62656A",
+    "ironColorHex": "#FFFFFF",
+    "berryBushColorHex": "#E84393",
+    "selectionColorHex": "#FFE066"
+  },
   "ui": {
     "woodFormat": "{0}",
     "stoneFormat": "{0}",

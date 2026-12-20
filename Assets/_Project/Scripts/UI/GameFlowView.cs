@@ -25,6 +25,7 @@ namespace Project.UI
         [SerializeField] private Button playButton;
         [SerializeField] private Button leaveButton;
         [SerializeField] private Button restartButton;
+        [SerializeField] private Button villageButton;
         [SerializeField] private TMP_Text leaveButtonText;
         [SerializeField] private TMP_Text bankText;
         [SerializeField] private TMP_Text gameOverTitleText;
@@ -36,6 +37,7 @@ namespace Project.UI
         public event Action OnPlayClicked;
         public event Action OnLeaveClicked;
         public event Action OnRestartClicked;
+        public event Action OnVillageClicked;
 
         public void Configure(GameFlowLabels labels)
         {
@@ -47,6 +49,7 @@ namespace Project.UI
             playButton.onClick.AddListener(HandlePlayClicked);
             leaveButton.onClick.AddListener(HandleLeaveClicked);
             restartButton.onClick.AddListener(HandleRestartClicked);
+            if (villageButton != null) villageButton.onClick.AddListener(HandleVillageClicked);
         }
 
         private void OnDisable()
@@ -54,6 +57,7 @@ namespace Project.UI
             playButton.onClick.RemoveListener(HandlePlayClicked);
             leaveButton.onClick.RemoveListener(HandleLeaveClicked);
             restartButton.onClick.RemoveListener(HandleRestartClicked);
+            if (villageButton != null) villageButton.onClick.RemoveListener(HandleVillageClicked);
         }
 
         private void Update()
@@ -75,6 +79,7 @@ namespace Project.UI
             mainMenuPanel.SetActive(true);
             hudPanel.SetActive(false);
             gameOverPanel.SetActive(false);
+            if (villageButton != null) villageButton.gameObject.SetActive(true);
         }
 
         public void ShowPlaying()
@@ -85,6 +90,7 @@ namespace Project.UI
             mainMenuPanel.SetActive(false);
             hudPanel.SetActive(true);
             gameOverPanel.SetActive(false);
+            if (villageButton != null) villageButton.gameObject.SetActive(false);
 
             leaveButton.interactable = true;
             leaveButtonText.text = _labels.LeaveButtonText;
@@ -106,6 +112,7 @@ namespace Project.UI
             mainMenuPanel.SetActive(false);
             hudPanel.SetActive(false);
             gameOverPanel.SetActive(true);
+            if (villageButton != null) villageButton.gameObject.SetActive(true);
 
             gameOverTitleText.text = _labels.GameOverTitle;
             finalScoreText.text = string.Format(_labels.LostSummaryFormat, lostItemCount);
@@ -119,6 +126,7 @@ namespace Project.UI
             mainMenuPanel.SetActive(false);
             hudPanel.SetActive(false);
             gameOverPanel.SetActive(true);
+            if (villageButton != null) villageButton.gameObject.SetActive(true);
 
             gameOverTitleText.text = _labels.ExtractedTitle;
             string bankedLine = string.Format(_labels.BankedSummaryFormat, runWood, runStone, runFood, runIron);
@@ -135,6 +143,7 @@ namespace Project.UI
 
         private void HandlePlayClicked() => OnPlayClicked?.Invoke();
         private void HandleLeaveClicked() => OnLeaveClicked?.Invoke();
+        private void HandleVillageClicked() => OnVillageClicked?.Invoke();
 
         private void HandleRestartClicked()
         {
